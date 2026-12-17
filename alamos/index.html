@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mueblería Álamos · Propuestas de página web</title>
+<meta name="claude:search" content="Portada que presenta tres prototipos de página web para Mueblería Álamos: landing, catálogo con cotizador y tienda en línea con 3D.">
+<meta name="description" content="Tres prototipos de página web con el catálogo de Mueblería Álamos, Grupo A&F.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mueblería Álamos · Propuestas de página web">
+<meta property="og:description" content="Tres prototipos de página web con el catálogo de Mueblería Álamos, Grupo A&F.">
+<meta property="og:image" content="https://juserora.github.io/prototipos-rango/alamos/assets/og-alamos.jpg">
+<meta name="theme-color" content="#0B1530">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#14213D;--navy2:#0B1530;--gold:#C9A24B;--gold2:#E6C77A;--ivory:#F7F3EA}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:var(--navy2);color:var(--ivory);font-family:Manrope,system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:56px 22px 40px}
+.logo{height:120px;width:auto;opacity:0;animation:in .9s .1s forwards}
+.kicker{margin-top:26px;font-weight:600;font-size:.9rem;color:var(--gold2);opacity:0;animation:in .9s .25s forwards}
+h1{font-weight:400;font-family:"Outfit",Georgia,serif;font-weight:400;font-size:clamp(2rem,4.6vw,3.4rem);text-align:center;margin:10px 0 8px;opacity:0;animation:in .9s .35s forwards}
+.sub{color:#cfd5e2;text-align:center;max-width:620px;line-height:1.6;opacity:0;animation:in .9s .45s forwards}
+.line{width:90px;height:1px;background:rgba(255,255,255,.2);margin:26px auto}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;width:min(1180px,100%);margin-top:18px}
+a.card{position:relative;display:flex;flex-direction:column;text-decoration:none;color:inherit;background:rgba(255,255,255,.04);border:1px solid rgba(201,162,75,.28);border-radius:14px;overflow:hidden;transition:transform .45s cubic-bezier(.2,.7,.2,1),border-color .3s,box-shadow .45s;opacity:0;animation:in .9s forwards}
+a.card:nth-child(1){animation-delay:.55s}a.card:nth-child(2){animation-delay:.7s}a.card:nth-child(3){animation-delay:.85s}
+a.card:hover,a.card:focus-visible{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
+a.card:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.ph{aspect-ratio:16/10;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+a.card:hover .ph img{transform:scale(1.06)}
+.body{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{font-size:.85rem;font-weight:600;color:var(--gold2)}
+h2{font-family:"Outfit",Georgia,serif;font-weight:400;font-size:1.7rem}
+ul{list-style:none;display:grid;gap:6px;color:#d6dbe6;font-size:.9rem;line-height:1.45}
+li{display:flex;gap:10px;align-items:baseline}
+li::before{content:"";flex:none;width:12px;height:1px;background:#8f9ab3;transform:translateY(-4px)}
+.go{margin-top:auto;padding-top:12px;color:var(--gold2);font-weight:600;font-size:.88rem;letter-spacing:.06em}
+footer{margin-top:44px;font-size:.78rem;color:#8f9ab3;text-align:center}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (max-width:900px){.grid{grid-template-columns:1fr;max-width:520px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;transition:none!important}}
+</style>
+<style id="tipo-v3">h1,h2,h3,.display{font-family:"Outfit",system-ui,sans-serif;font-weight:500;letter-spacing:-.03em;line-height:1.04}h1 em,h2 em,h3 em,h1 i,h2 i{font-style:normal;font-weight:300}</style>
+<!-- seo-final -->
+<link rel="canonical" href="https://juserora.github.io/prototipos-rango/alamos/">
+<meta property="og:url" content="https://juserora.github.io/prototipos-rango/alamos/">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<img class="logo" src="assets/logo-alamos-claro.png" alt="Mueblería Álamos, Grupo A&amp;F">
+<p class="kicker">Propuesta de página web</p>
+<h1>Tres caminos para mostrar sus muebles</h1>
+<p class="sub">Tres prototipos con el catálogo real de Mueblería Álamos. Cada uno crece sobre el anterior: escoja el que mejor se ajuste a su negocio.</p>
+<div class="line"></div>
+<div class="grid">
+  <a class="card" href="1-landing.html">
+    <div class="ph"><img src="assets/img/sala-moca-1.jpg" alt="Sala Moca"></div>
+    <div class="body"><span class="tag">Opción 1 · básica</span><h2>Landing de catálogo</h2>
+      <ul><li>Una sola página elegante</li><li>Los 10 productos resumidos</li><li>Botón de WhatsApp en cada producto</li><li>Contacto, redes y ubicación</li></ul>
+      <span class="go">Ver prototipo →</span></div>
+  </a>
+  <a class="card" href="2-catalogo.html">
+    <div class="ph"><img src="assets/img/linea-de-comedores-flor-morada-1.jpg" alt="Comedor Flor Morada"></div>
+    <div class="body"><span class="tag">Opción 2 · intermedia</span><h2>Catálogo con cotizador</h2>
+      <ul><li>Video de portada y varias pestañas</li><li>Ficha con galería de cada producto</li><li>Medidas, tela y color a elección</li><li>La cotización llega armada a WhatsApp</li></ul>
+      <span class="go">Ver prototipo →</span></div>
+  </a>
+  <a class="card" href="3-tienda.html">
+    <div class="ph"><img src="assets/img/sofa-katar-1.jpg" alt="Sofá Katar"></div>
+    <div class="body"><span class="tag">Opción 3 · profesional</span><h2>Tienda en línea 3D</h2>
+      <ul><li>Portada con video del catálogo</li><li>Visor 3D: girar y cambiar la tela en vivo</li><li>Carrito y proceso de compra</li><li>Panel para cambiar precios y productos</li></ul>
+      <span class="go">Ver prototipo →</span></div>
+  </a>
+</div>
+<footer>Prototipos diseñados por Rango Creative Studio · Precios de productos de referencia</footer>
+</body>
+</html>

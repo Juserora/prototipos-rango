@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CENIEL · Electricista en Barrancabermeja</title>
+<meta name="claude:search" content="Página de aterrizaje de CENIEL, servicios y soluciones eléctricas en Barrancabermeja y el corregimiento El Centro. Presenta servicios residenciales, comerciales e industriales, solución de fallas, precios de referencia, normatividad RETIE y NTC 2050 y consejos de seguridad eléctrica. Incluye contacto por WhatsApp con formulario que arma el mensaje.">
+<meta name="description" content="Electricista en Barrancabermeja y El Centro: instalaciones residenciales, comerciales e industriales, mantenimiento y solución de fallas bajo RETIE. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#1E40FF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='110' fill='%231E40FF'/%3E%3Cpath d='M386 154A165 165 0 1 0 386 358' fill='none' stroke='%23fff' stroke-width='54' stroke-linecap='round'/%3E%3Cpath d='M268 128H320L293 223H329L264 384L278 277H243Z' fill='%23FFD21F'/%3E%3C/svg%3E">
+<style>
+:root{
+  --azul:#1E40FF; --azul-2:#1530C7; --cielo:#DCE3FF; --noche:#0B1533; --chispa:#FFD21F;
+  --cobre:#D9733B; --niebla:#EEF2FA; --blanco:#fff; --wa:#25D366;
+  --ink-2:#3B4566; --line:#D7DEEE;
+  --r:18px; --r-sm:14px;
+  --shadow:0 18px 40px -18px rgba(21,48,199,.35), 0 2px 6px rgba(11,21,51,.06);
+  --font-t:"Sora", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-b:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --wrap:1200px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--font-b);color:var(--noche);background:#fff;font-size:17px;line-height:1.6;overflow-x:hidden}
+img,svg{max-width:100%}
+h1,h2,h3,h4{font-family:var(--font-t);line-height:1.05;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.2vw,3.25rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:700;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+section{scroll-margin-top:76px;position:relative}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--chispa);outline-offset:3px;border-radius:8px}
+.on-light :focus-visible, .light :focus-visible{outline-color:var(--azul)}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--chispa);color:var(--noche);padding:12px 18px;border-radius:12px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:600 1rem/1 var(--font-b);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .2s ease, background-color .2s ease, box-shadow .2s ease, color .2s ease;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-chispa{background:var(--chispa);color:var(--noche);box-shadow:0 10px 24px -10px rgba(255,210,31,.8)}
+.btn-chispa:hover{background:#ffdc4d}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-azul{background:var(--azul);color:#fff}
+.btn-azul:hover{background:var(--azul-2)}
+.btn-line{border-color:var(--azul);color:var(--azul);background:#fff}
+.btn-line:hover{background:var(--cielo)}
+
+/* Header */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;transition:background-color .3s ease, box-shadow .3s ease;--logo-ink:#fff;--logo-bolt:var(--chispa)}
+.hdr .wrap{display:flex;align-items:center;gap:24px;height:76px}
+.brand{display:flex;align-items:center;min-height:44px;flex:none}
+.brand svg{width:auto;height:48px;aspect-ratio:866/250;display:block}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{color:#fff;text-decoration:none;font-weight:500;font-size:.95rem;padding:0 12px;min-height:44px;display:flex;align-items:center;border-radius:10px;transition:background-color .2s, color .2s}
+.nav a:hover{background:rgba(255,255,255,.12)}
+.hdr .btn{min-height:46px;padding:0 18px;font-size:.95rem}
+.menu-btn{display:none;width:46px;height:46px;border-radius:12px;border:2px solid rgba(255,255,255,.5);background:transparent;color:#fff;align-items:center;justify-content:center;cursor:pointer}
+.menu-btn svg{width:22px;height:22px}
+.hdr.scrolled{background:rgba(255,255,255,.97);box-shadow:0 8px 30px -12px rgba(11,21,51,.25);--logo-ink:var(--noche);--logo-bolt:var(--azul)}
+@supports (backdrop-filter:blur(8px)){.hdr.scrolled{background:rgba(255,255,255,.88);backdrop-filter:blur(12px)}}
+.hdr.scrolled .nav a{color:var(--noche)}
+.hdr.scrolled .nav a:hover{background:var(--niebla)}
+.hdr.scrolled .menu-btn{color:var(--noche);border-color:var(--line)}
+.hdr.scrolled :focus-visible{outline-color:var(--azul)}
+@media (max-width:1060px){
+  .nav{position:absolute;top:76px;left:12px;right:12px;flex-direction:column;background:#fff;border-radius:18px;padding:10px;box-shadow:0 24px 60px -20px rgba(11,21,51,.45);display:none}
+  .nav.open{display:flex}
+  .nav a{color:var(--noche)!important;min-height:52px;padding:0 16px;font-size:1.05rem}
+  .nav a:hover{background:var(--niebla)}
+  .menu-btn{display:inline-flex;margin-left:auto}
+  .hdr .btn{order:3}
+  .menu-btn{order:2}
+}
+@media (max-width:520px){
+  .hdr .btn .lbl{display:none}
+  .hdr .btn{width:46px;padding:0}
+  .brand svg{height:38px}
+  .hdr .wrap{gap:10px}
+}
+
+/* Hero */
+.hero{background:var(--azul);color:#fff;overflow:hidden;padding:124px 0 0}
+.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;position:relative;z-index:1}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;opacity:.16;pointer-events:none}
+.hero h1{font-size:clamp(1.9rem,8.6vw,2.9rem);font-weight:800;letter-spacing:-.035em}
+.hero h1 .hl{color:var(--chispa)}
+.hero .lead{font-size:clamp(1.05rem,1.4vw,1.2rem);color:rgba(255,255,255,.88);margin-top:22px;max-width:34em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.kpis{list-style:none;margin:36px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.kpis li{display:flex;align-items:center;gap:8px;background:rgba(11,21,51,.28);border:1px solid rgba(255,255,255,.18);padding:9px 14px;border-radius:999px;font-size:.92rem;font-weight:500}
+.kpis svg{width:18px;height:18px;color:var(--chispa);flex:none}
+.hero-art{position:relative}
+.hero-art svg{display:block;width:100%;height:auto}
+.hero-foot{position:relative;z-index:1;margin-top:40px;border-top:1px solid rgba(255,255,255,.18)}
+.hero-foot .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;padding-top:20px;padding-bottom:22px;font-size:.92rem;color:rgba(255,255,255,.82)}
+.hero-foot b{color:#fff;font-weight:600}
+@media (min-width:901px){.hero h1{font-size:clamp(2.6rem,4.6vw,4.1rem)}}
+@media (max-width:900px){
+  .hero{padding-top:104px}
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .hero-art{max-width:560px;margin:0 auto;width:100%}
+}
+
+/* Illustration animations */
+.pulse{stroke-dasharray:7 93;animation:flow 3.2s linear infinite}
+.pulse.d2{animation-delay:-.8s}.pulse.d3{animation-delay:-1.6s}.pulse.d4{animation-delay:-2.4s}.pulse.d5{animation-delay:-1.2s}
+@keyframes flow{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}
+.glow{animation:glow 3s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.55}50%{opacity:1}}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.twinkle{animation:tw 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.twinkle.t2{animation-delay:-.9s}.twinkle.t3{animation-delay:-1.7s}
+@keyframes tw{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1)}}
+.fan{animation:fan .5s linear infinite;transform-box:fill-box;transform-origin:center}
+@keyframes fan{0%{transform:scaleX(1)}50%{transform:scaleX(.25)}100%{transform:scaleX(1)}}
+.blink{animation:blink 2s steps(2,start) infinite}
+@keyframes blink{to{visibility:hidden}}
+.trace{stroke-dasharray:6 10;animation:trace 6s linear infinite}
+@keyframes trace{to{stroke-dashoffset:-160}}
+
+/* Section shell */
+.sec{padding:clamp(72px,9vw,120px) 0}
+.sec-head{display:grid;grid-template-columns:1fr 1fr;gap:24px 56px;align-items:end;margin-bottom:clamp(36px,5vw,56px)}
+.sec-head p{color:var(--ink-2);font-size:1.08rem;max-width:36em}
+@media (max-width:820px){.sec-head{grid-template-columns:1fr}}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:.82rem;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--cielo);color:var(--azul-2)}
+.tag.cobre{background:#FBE7DB;color:#8A3E14}
+
+/* Servicios */
+.svc-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:auto auto;gap:20px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px;transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#C5D0F2}
+.ico{width:56px;height:56px;border-radius:16px;background:var(--cielo);color:var(--azul);display:grid;place-items:center;margin-bottom:20px;flex:none}
+.ico svg{width:28px;height:28px}
+.card h3{margin-bottom:10px}
+.card p{color:var(--ink-2);font-size:.98rem}
+.svc-main{grid-row:span 2;background:var(--noche);color:#fff;border:0;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.svc-main p{color:rgba(255,255,255,.82)}
+.svc-main .ico{background:var(--azul);color:#fff}
+.svc-main h3{font-size:1.6rem}
+.svc-main .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.svc-main .chips span{font-size:.84rem;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.25)}
+.svc-main .mini{margin-top:auto;padding-top:24px}
+.svc-main .mini svg{display:block;width:100%;height:auto}
+.svc-main .lead-tag{align-self:flex-start;background:var(--chispa);color:var(--noche);font-weight:700;font-size:.82rem;padding:5px 12px;border-radius:999px;margin-bottom:18px}
+@media (max-width:980px){.svc-grid{grid-template-columns:1fr 1fr}.svc-main{grid-column:1/-1;grid-row:auto}.svc-main .mini{max-width:520px}}
+@media (max-width:620px){.svc-grid{grid-template-columns:1fr}}
+
+/* Soluciones */
+.dark{background:var(--noche);color:#fff}
+.sol-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,80px);align-items:start}
+.sol-intro p{color:rgba(255,255,255,.8);font-size:1.08rem;margin-top:20px}
+.promise{margin-top:28px;background:var(--azul);border-radius:var(--r);padding:24px;display:flex;gap:18px;align-items:center}
+.promise .big{font-family:var(--font-t);font-weight:800;font-size:2rem;color:var(--chispa);line-height:1}
+.promise small{display:block;color:rgba(255,255,255,.85);font-size:.92rem;margin-top:4px}
+.promise .bolt{width:52px;height:52px;flex:none;border-radius:14px;background:var(--chispa);display:grid;place-items:center}
+.promise .bolt svg{width:auto;height:30px;display:block}
+.sol-intro .btn{margin-top:24px}
+.fails{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fail{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;padding:20px 22px;border-radius:var(--r-sm);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:background-color .25s, border-color .25s, transform .25s}
+.fail:hover{background:rgba(30,64,255,.18);border-color:rgba(30,64,255,.6);transform:translateX(4px)}
+.fail .fi{width:52px;height:52px;border-radius:14px;background:rgba(255,210,31,.12);color:var(--chispa);display:grid;place-items:center}
+.fail .fi svg{width:26px;height:26px}
+.fail h3{font-size:1.08rem;margin-bottom:6px}
+.fail p{color:rgba(255,255,255,.75);font-size:.95rem;display:flex;gap:8px}
+.fail p svg{width:18px;height:18px;flex:none;margin-top:3px;color:var(--cobre)}
+@media (min-width:901px){.sol-intro{position:sticky;top:110px}}
+@media (max-width:900px){.sol-grid{grid-template-columns:1fr}}
+
+/* Precios */
+.mist{background:var(--niebla)}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.price{background:#fff;border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:14px;border:1px solid transparent;transition:transform .25s, box-shadow .25s, border-color .25s}
+.price:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#C5D0F2}
+.price .row{display:flex;align-items:center;gap:14px}
+.price .ico{margin:0;width:48px;height:48px;border-radius:14px}
+.price .ico svg{width:24px;height:24px}
+.price h3{font-size:1.06rem}
+.price .amt{margin-top:auto;padding-top:14px;border-top:1px dashed var(--line);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price .from{font-size:.88rem;color:var(--ink-2)}
+.price .val{font-family:var(--font-t);font-weight:800;font-size:1.9rem;color:var(--azul);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.price .unit{font-size:.88rem;color:var(--ink-2)}
+.price.feat{background:var(--azul);color:#fff}
+.price.feat .ico{background:rgba(255,255,255,.14);color:var(--chispa)}
+.price.feat .val{color:var(--chispa)}
+.price.feat .from,.price.feat .unit{color:rgba(255,255,255,.8)}
+.price.feat .amt{border-color:rgba(255,255,255,.3)}
+.price.feat p{color:rgba(255,255,255,.85)}
+.price p{font-size:.93rem;color:var(--ink-2)}
+@media (max-width:980px){.price-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.price-grid{grid-template-columns:1fr}}
+.catalog{margin-top:26px}
+.catalog summary{list-style:none;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--noche);color:#fff;font-weight:600;cursor:pointer;transition:background-color .2s, transform .2s}
+.catalog summary::-webkit-details-marker{display:none}
+.catalog summary:hover{background:#16224a;transform:translateY(-2px)}
+.catalog summary svg{width:20px;height:20px;transition:transform .3s}
+.catalog[open] summary svg{transform:rotate(180deg)}
+.catalog .less{display:none}
+.catalog[open] .less{display:inline}
+.catalog[open] .more{display:none}
+.cat-list{list-style:none;margin:20px 0 0;padding:8px;background:#fff;border-radius:var(--r);display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+.catalog[open] .cat-list{animation:drop .4s ease}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.cat-list li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 16px;border-bottom:1px solid var(--niebla)}
+.cat-list li span:first-child{font-weight:500}
+.cat-list li b{font-family:var(--font-t);color:var(--azul);white-space:nowrap;font-size:1.05rem;text-align:right}
+.cat-list li b small{display:block;font-family:var(--font-b);font-weight:500;color:var(--ink-2);font-size:.78rem}
+.cat-list li b.q{color:var(--noche);font-size:.92rem;white-space:normal;max-width:11em}
+@media (max-width:760px){.cat-list{grid-template-columns:1fr}}
+.note{display:flex;gap:10px;align-items:flex-start;margin-top:22px;color:var(--ink-2);font-size:.94rem}
+.note svg{width:20px;height:20px;flex:none;color:var(--cobre);margin-top:2px}
+
+/* Normatividad */
+.norma{background:var(--azul);color:#fff;padding:clamp(56px,7vw,84px) 0;overflow:hidden}
+.norma .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:24px;align-items:center}
+.norma h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+.norma h2 + p{margin-top:14px;color:rgba(255,255,255,.85)}
+.badge{display:flex;gap:16px;align-items:center;background:rgba(11,21,51,.3);border:1px solid rgba(255,255,255,.2);border-radius:var(--r);padding:22px}
+.badge .seal{width:76px;height:76px;flex:none}
+.badge b{display:block;font-family:var(--font-t);font-size:1.35rem;line-height:1.1}
+.badge span{font-size:.92rem;color:rgba(255,255,255,.82)}
+.norma-bg{position:absolute;inset:0;width:100%;height:100%;opacity:.18;pointer-events:none}
+.norma .fine{grid-column:1/-1;font-size:.88rem;color:rgba(255,255,255,.75);display:flex;gap:8px;align-items:flex-start}
+.norma .fine svg{width:18px;height:18px;flex:none;margin-top:2px;color:var(--chispa)}
+@media (max-width:980px){.norma .wrap{grid-template-columns:1fr 1fr}.norma .wrap>div:first-child{grid-column:1/-1}}
+@media (max-width:620px){.norma .wrap{grid-template-columns:1fr}}
+
+/* Seguridad */
+.safe-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:24px;align-items:stretch}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tip{display:flex;gap:16px;padding:22px;border-radius:var(--r);background:var(--niebla);transition:background-color .25s, transform .25s}
+.tip:hover{background:var(--cielo);transform:translateY(-3px)}
+.tip .ico{width:48px;height:48px;border-radius:14px;margin:0;background:#fff}
+.tip .ico svg{width:24px;height:24px}
+.tip h3{font-size:1.04rem;margin-bottom:6px}
+.tip p{font-size:.93rem;color:var(--ink-2)}
+.alert{background:var(--chispa);border-radius:22px;padding:30px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.alert h3{font-size:1.6rem;line-height:1.1;margin-bottom:8px}
+.alert > p{font-size:.98rem}
+.alert ul{list-style:none;margin:20px 0 24px;padding:0;display:grid;gap:10px}
+.alert li{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.55);padding:12px 14px;border-radius:12px;font-weight:600}
+.alert li svg{width:22px;height:22px;flex:none;color:var(--noche)}
+.alert .btn{margin-top:auto;align-self:flex-start;background:var(--noche);color:#fff}
+.alert .btn:hover{background:#16224a}
+.alert :focus-visible{outline-color:var(--noche)}
+.alert .warn-bg{position:absolute;right:-24px;bottom:-28px;width:170px;height:170px;opacity:.1;pointer-events:none}
+.alert > *:not(.warn-bg){position:relative}
+@media (max-width:980px){.safe-grid{grid-template-columns:1fr}}
+@media (max-width:620px){.tips{grid-template-columns:1fr}}
+
+/* Proyectos */
+.proj-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.proj{background:#fff;border-radius:var(--r);overflow:hidden;transition:transform .25s, box-shadow .25s}
+.proj:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.proj .scene{position:relative;aspect-ratio:4/3;overflow:hidden}
+.proj .scene svg{display:block;width:100%;height:100%;transition:transform .5s ease}
+.proj:hover .scene svg{transform:scale(1.04)}
+.proj .ref{position:absolute;left:12px;bottom:12px;background:rgba(11,21,51,.78);color:#fff;font-size:.76rem;font-weight:500;padding:5px 10px;border-radius:999px}
+.proj .body{padding:18px 20px 22px}
+.proj h3{font-size:1.1rem;margin-bottom:6px}
+.proj p{font-size:.92rem;color:var(--ink-2)}
+@media (max-width:1080px){.proj-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.proj-grid{grid-template-columns:1fr}}
+
+/* Aliados */
+.ally-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:20px}
+.ally{border-radius:22px;padding:32px;border:1px solid var(--line);position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start}
+.ally .net{display:block;width:100%;height:auto;margin-top:auto;padding-top:24px}
+.ally .pending{order:0}
+.ally h3{font-size:1.4rem;margin:14px 0 10px}
+.ally p{color:var(--ink-2)}
+.ally .ico{width:64px;height:64px}
+.ally .ico svg{width:32px;height:32px}
+.ally.conv{background:var(--noche);color:#fff;border:0}
+.ally.conv p{color:rgba(255,255,255,.8)}
+.ally.conv .ico{background:var(--cobre);color:#fff}
+.steps{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.steps li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px;font-size:.93rem;color:rgba(255,255,255,.88)}
+.steps li svg{width:24px;height:24px;color:var(--chispa);display:block;margin-bottom:10px}
+.steps li b{display:block;color:#fff;font-size:1rem;margin-bottom:4px}
+.pending{display:inline-flex;align-items:center;gap:6px;margin-top:18px;font-size:.84rem;font-weight:600;color:#8A3E14;background:#FBE7DB;padding:6px 12px;border-radius:999px}
+.ally.conv .pending{background:rgba(217,115,59,.2);color:#FFC9A8}
+@media (max-width:900px){.ally-grid{grid-template-columns:1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* Contacto */
+.contact{background:var(--azul);color:#fff;overflow:hidden}
+.contact-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(32px,5vw,64px);align-items:start;position:relative;z-index:1}
+.contact .intro p{color:rgba(255,255,255,.86);margin-top:18px;font-size:1.08rem}
+.c-list{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px}
+.c-list li{display:flex;gap:14px;align-items:flex-start;background:rgba(11,21,51,.25);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:18px}
+.c-list .ci{width:44px;height:44px;border-radius:12px;background:var(--chispa);color:var(--noche);display:grid;place-items:center;flex:none}
+.c-list .ci svg{width:22px;height:22px}
+.c-list b{display:block;font-size:1.05rem}
+.c-list small{color:rgba(255,255,255,.75);font-size:.85rem}
+.c-list a{text-decoration:none}
+.c-list a:hover{text-decoration:underline}
+.form{background:#fff;color:var(--noche);border-radius:24px;padding:clamp(24px,3.5vw,38px);box-shadow:0 30px 60px -24px rgba(11,21,51,.55)}
+.form h3{font-size:1.45rem;margin-bottom:6px}
+.form > p{color:var(--ink-2);font-size:.95rem;margin-bottom:22px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{display:flex;flex-direction:column;gap:7px;margin-bottom:14px}
+.field label{font-weight:600;font-size:.92rem}
+.field input,.field select,.field textarea{font:inherit;font-size:1rem;color:var(--noche);background:var(--niebla);border:2px solid transparent;border-radius:12px;padding:12px 14px;min-height:50px;width:100%;transition:border-color .2s, background-color .2s}
+.field textarea{min-height:110px;resize:vertical}
+.field select{appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230B1533' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:20px;padding-right:42px}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--azul);background:#fff}
+.field input:focus-visible,.field select:focus-visible,.field textarea:focus-visible{box-shadow:0 0 0 4px var(--cielo)}
+.form .btn{width:100%;margin-top:6px;background:var(--wa);color:#06341A}
+.form .btn:hover{background:#38dd74}
+.form .btn:focus-visible{outline-color:var(--azul)}
+.form .fine{font-size:.82rem;color:var(--ink-2);margin-top:12px;text-align:center}
+.err{color:#B4281C;font-size:.86rem;font-weight:500;min-height:0}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
+@media (max-width:480px){.f2{grid-template-columns:1fr;gap:0}}
+
+/* Footer */
+.ftr{background:var(--noche);color:#fff;padding:64px 0 30px}
+.ftr-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:32px;align-items:start}
+.footer-logo{width:240px;height:auto;display:block}
+.ftr p{color:rgba(255,255,255,.72);font-size:.95rem;margin-top:16px;max-width:26em}
+.ftr h4{font-size:1rem;margin-bottom:14px}
+.ftr ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.ftr ul a{color:rgba(255,255,255,.78);text-decoration:none;display:inline-flex;min-height:36px;align-items:center}
+.ftr ul a:hover{color:var(--chispa)}
+.ftr-bottom{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:.86rem;color:rgba(255,255,255,.6)}
+.ftr-bottom b{color:#fff;font-weight:600}
+@media (max-width:820px){.ftr-grid{grid-template-columns:1fr 1fr}.ftr-grid>div:first-child{grid-column:1/-1}}
+
+/* Floating WhatsApp */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(11,21,51,.5);transition:transform .2s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:32px;height:32px}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:ring 2.6s ease-out infinite}
+@keyframes ring{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.55);opacity:0}}
+.wa-float:focus-visible{outline-color:var(--azul)}
+
+/* Reveal (only when JS is active) */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.08s}.js .rv.d2{transition-delay:.16s}.js .rv.d3{transition-delay:.24s}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+<script>document.documentElement.classList.add('js');</script>
+<!-- seo-final -->
+<link rel="canonical" href="https://juserora.github.io/prototipos-rango/ceniel/1-landing/">
+<meta property="og:title" content="CENIEL · Electricista en Barrancabermeja">
+<meta property="og:description" content="Electricista en Barrancabermeja y El Centro: instalaciones residenciales, comerciales e industriales, mantenimiento y solución de fallas bajo RETIE. Cotiza por WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://juserora.github.io/prototipos-rango/ceniel/1-landing/">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "CENIEL · Servicios y Soluciones Eléctricas", "url": "https://juserora.github.io/prototipos-rango/ceniel/", "telephone": "+57 300 000 0000", "address": {"@type": "PostalAddress", "addressLocality": "Barrancabermeja", "addressRegion": "Santander", "addressCountry": "CO"}, "areaServed": [{"@type": "City", "name": "Barrancabermeja"}, {"@type": "Place", "name": "El Centro, Barrancabermeja"}]}</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="logo-h" viewBox="48 50 866 250"><path d="M252.74,110.36 A105,105 0 1 0 252.74,239.64" fill="none" style="stroke:var(--logo-ink,#0B1533)" stroke-width="34" stroke-linecap="round"/><path d="M177.65,93.63 L210.73,93.63 L193.75,154.27 L216.25,154.27 L174.79,256.38 L184.27,188.45 L161.55,188.45 Z" style="fill:var(--logo-bolt,#1E40FF)"/><path d="M392.25 193.0Q377.4 193.0 366.75 187.82Q356.1 182.65 349.20 174.17Q342.3 165.7 339.0 155.8Q335.7 145.9 335.7 136.6V133.3Q335.7 122.95 339.07 112.97Q342.45 103.0 349.42 94.9Q356.4 86.8 366.9 82.0Q377.4 77.2 391.5 77.2Q406.5 77.2 418.12 82.82Q429.75 88.45 436.8 98.57Q443.85 108.7 445.05 122.05H417.15Q416.1 116.35 412.65 112.15Q409.2 107.95 403.79 105.62Q398.4 103.3 391.5 103.3Q385.05 103.3 379.87 105.55Q374.7 107.8 371.17 111.92Q367.65 116.05 365.77 121.9Q363.9 127.75 363.9 135.1Q363.9 142.45 365.77 148.3Q367.65 154.15 371.32 158.35Q375.0 162.55 380.25 164.72Q385.5 166.9 392.25 166.9Q402.75 166.9 410.02 161.8Q417.3 156.7 418.8 148.15H446.7Q445.35 160.45 438.45 170.64Q431.55 180.85 419.85 186.92Q408.15 193.0 392.25 193.0ZM464.1 190.0V80.5H491.1V190.0ZM488.1 190.0V167.2H534.3V190.0ZM488.1 145.75V122.95H531.15V145.75ZM488.1 103.3V80.5H533.4V103.3ZM555.6 190.0V80.5H601.35L637.8 167.8H643.05L640.05 170.5V80.5H666.15V190.0H620.1L583.65 102.7H578.4L581.4 100.0V190.0ZM743.85 190.0V80.5H770.85V190.0ZM767.85 190.0V167.2H814.05V190.0ZM767.85 145.75V122.95H810.90V145.75ZM767.85 103.3V80.5H813.15V103.3ZM835.35 190.0V80.5H863.25V190.0ZM860.25 190.0V165.7H904.65V190.0Z" style="fill:var(--logo-ink,#0B1533)"/><path d="M697.80,80.50 L720.30,80.50 L708.75,121.75 L724.05,121.75 L695.85,191.20 L702.30,145.00 L686.85,145.00 Z" style="fill:var(--logo-bolt,#1E40FF)"/><path d="M339.72 245.26Q337.74 245.26 336.27 244.64Q334.81 244.02 333.98 242.84Q333.15 241.65 333.09 239.97H336.10Q336.19 240.86 336.67 241.46Q337.15 242.06 337.94 242.35Q338.73 242.64 339.70 242.64Q340.71 242.64 341.48 242.33Q342.26 242.02 342.69 241.46Q343.13 240.91 343.13 240.17Q343.13 239.51 342.75 239.07Q342.36 238.63 341.67 238.33Q340.97 238.03 340.04 237.80L338.10 237.29Q335.96 236.74 334.76 235.63Q333.56 234.51 333.56 232.70Q333.56 231.18 334.37 230.05Q335.19 228.91 336.60 228.29Q338.01 227.66 339.80 227.66Q341.63 227.66 343.00 228.29Q344.38 228.92 345.16 230.04Q345.93 231.15 345.97 232.57H342.99Q342.88 231.47 342.01 230.87Q341.14 230.27 339.76 230.27Q338.79 230.27 338.10 230.56Q337.40 230.85 337.03 231.36Q336.66 231.86 336.66 232.52Q336.66 233.23 337.10 233.69Q337.54 234.15 338.21 234.42Q338.88 234.70 339.57 234.87L341.17 235.28Q342.12 235.51 343.02 235.89Q343.91 236.27 344.63 236.85Q345.35 237.43 345.77 238.26Q346.20 239.08 346.20 240.20Q346.20 241.70 345.43 242.84Q344.66 243.98 343.21 244.62Q341.76 245.26 339.72 245.26ZM352.60 245.0V227.89H363.71V230.47H355.67V235.09H363.12V237.64H355.67V242.41H363.76V245.0ZM370.43 245.0V227.89H376.82Q378.78 227.89 380.13 228.58Q381.47 229.27 382.16 230.50Q382.85 231.74 382.85 233.37Q382.85 235.00 382.15 236.20Q381.46 237.41 380.10 238.06Q378.75 238.72 376.78 238.72H372.21V236.18H376.37Q377.53 236.18 378.27 235.85Q379.00 235.52 379.36 234.89Q379.71 234.26 379.71 233.37Q379.71 232.45 379.36 231.80Q379.00 231.15 378.26 230.81Q377.52 230.46 376.35 230.46H373.49V245.0ZM380.05 245.0 375.89 237.23H379.24L383.48 245.0ZM394.30 245.0 388.21 227.89H391.57L394.60 236.78Q395.03 238.11 395.52 239.85Q396.01 241.59 396.59 243.78H395.94Q396.52 241.55 397.00 239.83Q397.47 238.11 397.89 236.78L400.82 227.89H404.18L398.18 245.0ZM413.12 227.89V245.0H410.05V227.89ZM427.44 245.22Q425.19 245.22 423.42 244.18Q421.66 243.14 420.63 241.17Q419.61 239.21 419.61 236.45Q419.61 233.69 420.64 231.72Q421.67 229.75 423.44 228.70Q425.22 227.66 427.44 227.66Q428.84 227.66 430.07 228.06Q431.29 228.45 432.25 229.22Q433.21 229.98 433.83 231.08Q434.45 232.18 434.65 233.58H431.56Q431.41 232.81 431.05 232.23Q430.69 231.64 430.15 231.24Q429.61 230.83 428.93 230.62Q428.26 230.40 427.49 230.40Q426.09 230.40 425.00 231.11Q423.92 231.82 423.30 233.16Q422.69 234.51 422.69 236.45Q422.69 238.42 423.31 239.76Q423.93 241.10 425.01 241.79Q426.10 242.48 427.48 242.48Q428.25 242.48 428.92 242.27Q429.60 242.06 430.15 241.65Q430.69 241.24 431.06 240.65Q431.43 240.06 431.56 239.30H434.66Q434.49 240.53 433.91 241.60Q433.33 242.68 432.39 243.49Q431.45 244.31 430.20 244.77Q428.96 245.22 427.44 245.22ZM444.13 227.89V245.0H441.07V227.89ZM458.49 245.22Q456.24 245.22 454.46 244.18Q452.68 243.14 451.66 241.17Q450.63 239.21 450.63 236.45Q450.63 233.69 451.66 231.72Q452.68 229.75 454.46 228.70Q456.24 227.66 458.49 227.66Q460.73 227.66 462.50 228.70Q464.28 229.75 465.31 231.72Q466.33 233.69 466.33 236.45Q466.33 239.21 465.31 241.18Q464.28 243.15 462.50 244.19Q460.73 245.22 458.49 245.22ZM458.49 242.48Q459.88 242.48 460.95 241.79Q462.03 241.09 462.64 239.74Q463.24 238.39 463.24 236.45Q463.24 234.49 462.64 233.14Q462.03 231.79 460.95 231.10Q459.88 230.40 458.49 230.40Q457.09 230.40 456.01 231.10Q454.93 231.80 454.32 233.15Q453.70 234.50 453.70 236.45Q453.70 238.39 454.32 239.74Q454.93 241.08 456.01 241.78Q457.09 242.48 458.49 242.48ZM478.83 245.26Q476.85 245.26 475.38 244.64Q473.92 244.02 473.09 242.84Q472.27 241.65 472.20 239.97H475.22Q475.30 240.86 475.78 241.46Q476.26 242.06 477.05 242.35Q477.85 242.64 478.81 242.64Q479.82 242.64 480.59 242.33Q481.37 242.02 481.81 241.46Q482.24 240.91 482.24 240.17Q482.24 239.51 481.86 239.07Q481.47 238.63 480.78 238.33Q480.08 238.03 479.15 237.80L477.21 237.29Q475.07 236.74 473.87 235.63Q472.67 234.51 472.67 232.70Q472.67 231.18 473.48 230.05Q474.30 228.91 475.71 228.29Q477.12 227.66 478.91 227.66Q480.74 227.66 482.12 228.29Q483.49 228.92 484.27 230.04Q485.04 231.15 485.08 232.57H482.10Q481.99 231.47 481.12 230.87Q480.26 230.27 478.87 230.27Q477.90 230.27 477.21 230.56Q476.51 230.85 476.14 231.36Q475.77 231.86 475.77 232.52Q475.77 233.23 476.21 233.69Q476.65 234.15 477.32 234.42Q477.99 234.70 478.68 234.87L480.28 235.28Q481.23 235.51 482.13 235.89Q483.02 236.27 483.74 236.85Q484.46 237.43 484.88 238.26Q485.31 239.08 485.31 240.20Q485.31 241.70 484.54 242.84Q483.77 243.98 482.32 244.62Q480.88 245.26 478.83 245.26ZM506.39 245.0V238.37L500.08 227.89H503.66L506.71 233.29Q507.20 234.13 507.57 234.94Q507.95 235.74 508.36 236.90H507.55Q507.94 235.73 508.32 234.92Q508.69 234.10 509.15 233.29L512.14 227.89H515.70L509.46 238.37V245.0ZM537.11 245.26Q535.12 245.26 533.66 244.64Q532.20 244.02 531.37 242.84Q530.54 241.65 530.47 239.97H533.49Q533.57 240.86 534.06 241.46Q534.54 242.06 535.33 242.35Q536.12 242.64 537.09 242.64Q538.10 242.64 538.87 242.33Q539.65 242.02 540.08 241.46Q540.52 240.91 540.52 240.17Q540.52 239.51 540.13 239.07Q539.75 238.63 539.05 238.33Q538.36 238.03 537.43 237.80L535.49 237.29Q533.34 236.74 532.14 235.63Q530.94 234.51 530.94 232.70Q530.94 231.18 531.76 230.05Q532.57 228.91 533.99 228.29Q535.40 227.66 537.19 227.66Q539.01 227.66 540.39 228.29Q541.77 228.92 542.54 230.04Q543.32 231.15 543.35 232.57H540.38Q540.27 231.47 539.40 230.87Q538.53 230.27 537.14 230.27Q536.18 230.27 535.48 230.56Q534.79 230.85 534.42 231.36Q534.04 231.86 534.04 232.52Q534.04 233.23 534.49 233.69Q534.93 234.15 535.60 234.42Q536.27 234.70 536.96 234.87L538.56 235.28Q539.51 235.51 540.40 235.89Q541.30 236.27 542.02 236.85Q542.73 237.43 543.16 238.26Q543.58 239.08 543.58 240.20Q543.58 241.70 542.81 242.84Q542.05 243.98 540.60 244.62Q539.15 245.26 537.11 245.26ZM557.31 245.22Q555.06 245.22 553.28 244.18Q551.50 243.14 550.48 241.17Q549.45 239.21 549.45 236.45Q549.45 233.69 550.48 231.72Q551.50 229.75 553.28 228.70Q555.06 227.66 557.31 227.66Q559.55 227.66 561.32 228.70Q563.10 229.75 564.13 231.72Q565.15 233.69 565.15 236.45Q565.15 239.21 564.13 241.18Q563.10 243.15 561.32 244.19Q559.55 245.22 557.31 245.22ZM557.31 242.48Q558.70 242.48 559.77 241.79Q560.85 241.09 561.46 239.74Q562.06 238.39 562.06 236.45Q562.06 234.49 561.46 233.14Q560.85 231.79 559.77 231.10Q558.70 230.40 557.31 230.40Q555.91 230.40 554.83 231.10Q553.75 231.80 553.14 233.15Q552.52 234.50 552.52 236.45Q552.52 238.39 553.14 239.74Q553.75 241.08 554.83 241.78Q555.91 242.48 557.31 242.48ZM571.65 245.0V227.89H574.71V242.41H582.27V245.0ZM595.47 245.25Q593.38 245.25 591.82 244.46Q590.26 243.67 589.39 242.28Q588.53 240.89 588.53 239.06V227.89H591.60V238.81Q591.60 239.87 592.08 240.71Q592.55 241.55 593.42 242.03Q594.29 242.50 595.47 242.50Q596.65 242.50 597.52 242.03Q598.38 241.55 598.86 240.71Q599.34 239.87 599.34 238.81V227.89H602.40V239.06Q602.40 240.89 601.54 242.28Q600.67 243.67 599.11 244.46Q597.56 245.25 595.47 245.25ZM616.72 245.22Q614.47 245.22 612.70 244.18Q610.93 243.14 609.91 241.17Q608.89 239.21 608.89 236.45Q608.89 233.69 609.91 231.72Q610.94 229.75 612.71 228.70Q614.49 227.66 616.72 227.66Q618.12 227.66 619.34 228.06Q620.56 228.45 621.52 229.22Q622.48 229.98 623.10 231.08Q623.72 232.18 623.93 233.58H620.84Q620.69 232.81 620.33 232.23Q619.96 231.64 619.42 231.24Q618.89 230.83 618.21 230.62Q617.53 230.40 616.76 230.40Q615.36 230.40 614.28 231.11Q613.19 231.82 612.58 233.16Q611.96 234.51 611.96 236.45Q611.96 238.42 612.58 239.76Q613.20 241.10 614.29 241.79Q615.37 242.48 616.75 242.48Q617.52 242.48 618.20 242.27Q618.87 242.06 619.42 241.65Q619.96 241.24 620.33 240.65Q620.70 240.06 620.84 239.30H623.94Q623.76 240.53 623.18 241.60Q622.61 242.68 621.66 243.49Q620.72 244.31 619.48 244.77Q618.23 245.22 616.72 245.22ZM633.41 227.89V245.0H630.34V227.89ZM647.77 245.22Q645.52 245.22 643.74 244.18Q641.96 243.14 640.93 241.17Q639.90 239.21 639.90 236.45Q639.90 233.69 640.93 231.72Q641.96 229.75 643.74 228.70Q645.52 227.66 647.77 227.66Q650.00 227.66 651.78 228.70Q653.55 229.75 654.58 231.72Q655.61 233.69 655.61 236.45Q655.61 239.21 654.58 241.18Q653.55 243.15 651.78 244.19Q650.00 245.22 647.77 245.22ZM647.77 242.48Q649.15 242.48 650.23 241.79Q651.30 241.09 651.91 239.74Q652.52 238.39 652.52 236.45Q652.52 234.49 651.91 233.14Q651.30 231.79 650.23 231.10Q649.15 230.40 647.77 230.40Q646.36 230.40 645.29 231.10Q644.21 231.80 643.59 233.15Q642.98 234.50 642.98 236.45Q642.98 238.39 643.59 239.74Q644.21 241.08 645.29 241.78Q646.36 242.48 647.77 242.48ZM662.10 245.0V227.89H665.57L671.48 237.31Q671.85 237.90 672.26 238.64Q672.68 239.38 673.12 240.29Q673.57 241.21 674.01 242.32H673.66Q673.58 241.36 673.52 240.34Q673.46 239.32 673.43 238.41Q673.40 237.50 673.40 236.87V227.89H676.51V245.0H673.03L667.69 236.51Q667.19 235.70 666.74 234.90Q666.29 234.11 665.78 233.11Q665.26 232.11 664.52 230.70H664.96Q665.03 231.95 665.09 233.07Q665.14 234.19 665.18 235.08Q665.22 235.96 665.22 236.50V245.0ZM683.54 245.0V227.89H694.66V230.47H686.61V235.09H694.06V237.64H686.61V242.41H694.70V245.0ZM707.38 245.26Q705.39 245.26 703.93 244.64Q702.46 244.02 701.64 242.84Q700.81 241.65 700.74 239.97H703.76Q703.84 240.86 704.32 241.46Q704.80 242.06 705.60 242.35Q706.39 242.64 707.35 242.64Q708.36 242.64 709.14 242.33Q709.91 242.02 710.35 241.46Q710.79 240.91 710.79 240.17Q710.79 239.51 710.40 239.07Q710.02 238.63 709.32 238.33Q708.63 238.03 707.70 237.80L705.76 237.29Q703.61 236.74 702.41 235.63Q701.21 234.51 701.21 232.70Q701.21 231.18 702.03 230.05Q702.84 228.91 704.25 228.29Q705.66 227.66 707.46 227.66Q709.28 227.66 710.66 228.29Q712.04 228.92 712.81 230.04Q713.59 231.15 713.62 232.57H710.65Q710.53 231.47 709.67 230.87Q708.80 230.27 707.41 230.27Q706.45 230.27 705.75 230.56Q705.06 230.85 704.68 231.36Q704.31 231.86 704.31 232.52Q704.31 233.23 704.75 233.69Q705.19 234.15 705.87 234.42Q706.54 234.70 707.23 234.87L708.82 235.28Q709.77 235.51 710.67 235.89Q711.57 236.27 712.28 236.85Q713.00 237.43 713.43 238.26Q713.85 239.08 713.85 240.20Q713.85 241.70 713.08 242.84Q712.31 243.98 710.87 244.62Q709.42 245.26 707.38 245.26ZM729.77 245.0V227.89H740.88V230.47H732.83V235.09H740.28V237.64H732.83V242.41H740.93V245.0ZM747.60 245.0V227.89H750.66V242.41H758.21V245.0ZM764.48 245.0V227.89H775.59V230.47H767.55V235.09H775.00V237.64H767.55V242.41H775.64V245.0ZM768.94 226.25 770.53 222.73H773.42L771.10 226.25ZM789.60 245.22Q787.35 245.22 785.58 244.18Q783.81 243.14 782.79 241.17Q781.77 239.21 781.77 236.45Q781.77 233.69 782.80 231.72Q783.82 229.75 785.60 228.70Q787.37 227.66 789.60 227.66Q791.00 227.66 792.22 228.06Q793.44 228.45 794.40 229.22Q795.36 229.98 795.98 231.08Q796.60 232.18 796.81 233.58H793.72Q793.57 232.81 793.21 232.23Q792.85 231.64 792.31 231.24Q791.77 230.83 791.09 230.62Q790.41 230.40 789.64 230.40Q788.24 230.40 787.16 231.11Q786.07 231.82 785.46 233.16Q784.84 234.51 784.84 236.45Q784.84 238.42 785.46 239.76Q786.08 241.10 787.17 241.79Q788.25 242.48 789.63 242.48Q790.40 242.48 791.08 242.27Q791.76 242.06 792.30 241.65Q792.85 241.24 793.21 240.65Q793.58 240.06 793.72 239.30H796.82Q796.65 240.53 796.07 241.60Q795.49 242.68 794.55 243.49Q793.60 244.31 792.36 244.77Q791.11 245.22 789.60 245.22ZM802.45 230.47V227.89H816.07V230.47H810.80V245.0H807.73V230.47ZM822.33 245.0V227.89H828.73Q830.69 227.89 832.04 228.58Q833.38 229.27 834.07 230.50Q834.76 231.74 834.76 233.37Q834.76 235.00 834.06 236.20Q833.37 237.41 832.01 238.06Q830.66 238.72 828.68 238.72H824.11V236.18H828.28Q829.44 236.18 830.18 235.85Q830.91 235.52 831.27 234.89Q831.62 234.26 831.62 233.37Q831.62 232.45 831.27 231.80Q830.91 231.15 830.17 230.81Q829.43 230.46 828.26 230.46H825.40V245.0ZM831.96 245.0 827.80 237.23H831.15L835.39 245.0ZM844.33 227.89V245.0H841.26V227.89ZM858.65 245.22Q856.40 245.22 854.64 244.18Q852.87 243.14 851.85 241.17Q850.82 239.21 850.82 236.45Q850.82 233.69 851.85 231.72Q852.88 229.75 854.65 228.70Q856.43 227.66 858.65 227.66Q860.05 227.66 861.28 228.06Q862.50 228.45 863.46 229.22Q864.42 229.98 865.04 231.08Q865.66 232.18 865.86 233.58H862.78Q862.63 232.81 862.26 232.23Q861.90 231.64 861.36 231.24Q860.82 230.83 860.15 230.62Q859.47 230.40 858.70 230.40Q857.30 230.40 856.21 231.11Q855.13 231.82 854.52 233.16Q853.90 234.51 853.90 236.45Q853.90 238.42 854.52 239.76Q855.14 241.10 856.23 241.79Q857.31 242.48 858.69 242.48Q859.46 242.48 860.13 242.27Q860.81 242.06 861.36 241.65Q861.90 241.24 862.27 240.65Q862.64 240.06 862.78 239.30H865.87Q865.70 240.53 865.12 241.60Q864.54 242.68 863.60 243.49Q862.66 244.31 861.41 244.77Q860.17 245.22 858.65 245.22ZM871.13 245.0 877.10 227.89H880.99L887.10 245.0H883.74L880.69 236.11Q880.25 234.73 879.76 232.99Q879.28 231.25 878.70 229.04H879.34Q878.76 231.28 878.30 233.03Q877.83 234.78 877.42 236.11L874.48 245.0ZM874.61 240.76V238.29H883.62V240.76ZM898.98 245.26Q896.99 245.26 895.53 244.64Q894.07 244.02 893.24 242.84Q892.41 241.65 892.34 239.97H895.36Q895.44 240.86 895.93 241.46Q896.41 242.06 897.20 242.35Q897.99 242.64 898.96 242.64Q899.97 242.64 900.74 242.33Q901.52 242.02 901.95 241.46Q902.39 240.91 902.39 240.17Q902.39 239.51 902.00 239.07Q901.62 238.63 900.93 238.33Q900.23 238.03 899.30 237.80L897.36 237.29Q895.21 236.74 894.01 235.63Q892.81 234.51 892.81 232.70Q892.81 231.18 893.63 230.05Q894.44 228.91 895.86 228.29Q897.27 227.66 899.06 227.66Q900.89 227.66 902.26 228.29Q903.64 228.92 904.42 230.04Q905.19 231.15 905.22 232.57H902.25Q902.14 231.47 901.27 230.87Q900.40 230.27 899.01 230.27Q898.05 230.27 897.35 230.56Q896.66 230.85 896.29 231.36Q895.91 231.86 895.91 232.52Q895.91 233.23 896.36 233.69Q896.80 234.15 897.47 234.42Q898.14 234.70 898.83 234.87L900.43 235.28Q901.38 235.51 902.27 235.89Q903.17 236.27 903.89 236.85Q904.60 237.43 905.03 238.26Q905.45 239.08 905.45 240.20Q905.45 241.70 904.69 242.84Q903.92 243.98 902.47 244.62Q901.02 245.26 898.98 245.26Z" style="fill:var(--logo-ink,#0B1533)"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.24 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></g></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/><path d="M8 9h8M8 13h5"/></g></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></g></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></g></symbol>
+    <symbol id="i-house" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v12h14V9"/><path d="m12.5 11-2 4h3l-2 4"/></g></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18l-1.5-5h-15Z"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 11.5V21h14v-9.5"/><path d="M10 21v-5h4v5"/></g></symbol>
+    <symbol id="i-factory" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h20"/><path d="M3 21V11l5 3v-3l5 3V8l5 3V4h3v17"/><path d="M7 17h2M12 17h2"/></g></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v5M15 2v5"/><path d="M6 7h12v4a6 6 0 0 1-12 0Z"/><path d="M12 17v5"/></g></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/><path d="m11.5 8-2 3h3l-2 3"/></g></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></g></symbol>
+    <symbol id="i-breaker" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><rect x="9" y="7" width="6" height="10" rx="1"/><path d="M12 7v4"/></g></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-2 2-5 5-5 8a7 7 0 0 0 7 7Z"/></g></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h4l3 5 4-8 3 9h4"/><path d="M3 20h18"/></g></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.3 1 2.1V17h6v-.2c0-.8.4-1.6 1-2.1A7 7 0 0 0 12 2Z"/></g></symbol>
+    <symbol id="i-outlet" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M9 9v3M15 9v3M10 16a2 2 0 0 1 4 0"/></g></symbol>
+    <symbol id="i-fan" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="2"/><path d="M12 10c0-4 1-7 4-7 2 0 2 3 0 5M14 12c4 0 7 1 7 4 0 2-3 2-5 0M12 14c0 4-1 7-4 7-2 0-2-3 0-5M10 12c-4 0-7-1-7-4 0-2 3-2 5 0"/></g></symbol>
+    <symbol id="i-tool" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M6 16V9a6 6 0 0 1 12 0v7"/><path d="M12 3v3M9.5 11l2.5 3 2.5-3"/></g></symbol>
+    <symbol id="i-ground" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v11M5 13h14M8 17h8M11 21h2"/></g></symbol>
+    <symbol id="i-multi" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="9" width="20" height="8" rx="3"/><path d="M7 12v2M11 12v2M15 12v2"/><path d="M19 9V6M19 6l2-2M19 6l-2-2"/></g></symbol>
+    <symbol id="i-tape" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h7M15 12h7"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M3 4l18 16"/></g></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/><path d="M4 4l16 16"/></g></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 15 2 2 4-4"/></g></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1"/><path d="M16 3.1a4 4 0 0 1 0 7.8M22 21v-1a6 6 0 0 0-4-5.7"/></g></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="m3 8 9 5 9-5M12 13v8"/></g></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></g></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.5L21 8H6"/></g></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></g></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></symbol>
+    <symbol id="i-ac" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="9" rx="2"/><path d="M6 10h12M7 17l-1 3M12 17v4M17 17l1 3"/></g></symbol>
+    <symbol id="bolt-brand" viewBox="242 128 87 256"><path d="M268.03,128.12 L320.01,128.12 L293.32,223.42 L328.67,223.42 L263.52,383.88 L278.42,277.14 L242.73,277.14 Z"/></symbol>
+    <pattern id="circ" width="160" height="160" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#fff" stroke-width="1.5" stroke-linecap="round">
+        <path d="M0 40h50l20 20h40M110 60v50l20 20h30M20 160v-40h40l20-20M80 0v20M140 0v30l-20 20"/>
+      </g>
+      <g fill="#fff"><circle cx="110" cy="60" r="3.5"/><circle cx="60" cy="120" r="3.5"/><circle cx="80" cy="20" r="3.5"/><circle cx="120" cy="50" r="3"/></g>
+    </pattern>
+  </defs>
+</svg>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="CENIEL, ir al inicio"><svg viewBox="0 0 866 250" aria-hidden="true"><use href="#logo-h"/></svg></a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#soluciones">Soluciones</a>
+      <a href="#precios">Precios</a>
+      <a href="#seguridad">Seguridad</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <a class="btn btn-chispa wa-link" href="https://wa.me/573000000000" target="_blank" rel="noopener" data-msg="Hola CENIEL, quiero cotizar un trabajo eléctrico." aria-label="Escribir por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg><span class="lbl">WhatsApp</span></a>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" id="inicio" aria-labelledby="h-hero">
+  <svg class="hero-bg" aria-hidden="true"><rect width="100%" height="100%" fill="url(#circ)"/></svg>
+  <div class="wrap hero-grid">
+    <div>
+      <h1 id="h-hero">Electricidad <span class="hl">segura</span> y rápida para tu casa o negocio en Barrancabermeja.</h1>
+      <p class="lead">Instalaciones, mantenimiento y solución de fallas eléctricas en El Centro y alrededores. Trabajo ordenado, conforme al RETIE y con precios claros desde la primera visita.</p>
+      <div class="ctas">
+        <a class="btn btn-chispa wa-link" href="https://wa.me/573000000000" target="_blank" rel="noopener" data-msg="Hola CENIEL, quiero una cotización para un trabajo eléctrico."><svg aria-hidden="true"><use href="#i-wa"/></svg>Cotiza por WhatsApp</a>
+        <a class="btn btn-ghost" href="#servicios">Ver servicios<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <ul class="kpis" aria-label="Lo que garantizamos">
+        <li><svg aria-hidden="true"><use href="#i-pin"/></svg>Atención en Barrancabermeja y El Centro</li>
+        <li><svg aria-hidden="true"><use href="#i-shield"/></svg>Trabajo bajo RETIE</li>
+        <li><svg aria-hidden="true"><use href="#i-chat"/></svg>Respuesta por WhatsApp</li>
+      </ul>
+    </div>
+
+    <div class="hero-art">
+      <svg viewBox="0 0 600 560" role="img" aria-labelledby="art-t">
+        <title id="art-t">Ilustración: corte de una casa con su instalación eléctrica, tablero de breakers y polo a tierra</title>
+        <defs>
+          <radialGradient id="hg" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#4D6BFF"/><stop offset="1" stop-color="#1E40FF" stop-opacity="0"/></radialGradient>
+          <radialGradient id="lamp" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#FFD21F" stop-opacity=".75"/><stop offset="1" stop-color="#FFD21F" stop-opacity="0"/></radialGradient>
+          <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A4CFF"/><stop offset="1" stop-color="#1530C7"/></linearGradient>
+        </defs>
+        <circle cx="290" cy="290" r="270" fill="url(#hg)"/>
+        <!-- circuit decorations -->
+        <g fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-linecap="round">
+          <path d="M100 300H54V196H16"/>
+          <path d="M100 410H70V452"/>
+          <path d="M250 110V58H392"/>
+          <path d="M480 290V246H500V218"/>
+          <path class="trace" stroke="#FFD21F" stroke-opacity=".9" d="M16 196H54V300H100"/>
+        </g>
+        <g fill="#fff"><circle cx="16" cy="196" r="5"/><circle cx="392" cy="58" r="5"/><circle cx="54" cy="248" r="3.5" fill-opacity=".7"/><circle cx="320" cy="58" r="3.5" fill-opacity=".7"/></g>
+        <!-- ground -->
+        <rect x="20" y="470" width="560" height="60" rx="14" fill="#1530C7" opacity=".55"/>
+        <path d="M20 470H580" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+        <!-- roof -->
+        <path d="M74 232 250 112 426 232Z" fill="url(#roof)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M180 200h140" stroke="#fff" stroke-opacity=".25" stroke-width="2"/>
+        <!-- body -->
+        <rect x="100" y="225" width="300" height="245" fill="#0B1533"/>
+        <rect x="116" y="240" width="268" height="100" rx="4" fill="#16275F"/>
+        <rect x="116" y="352" width="150" height="104" rx="4" fill="#16275F"/>
+        <rect x="276" y="352" width="108" height="104" rx="4" fill="#16275F"/>
+        <!-- upper floor: window, fan, AC, outlet -->
+        <rect x="134" y="268" width="58" height="50" rx="4" fill="#1E40FF"/>
+        <path d="M163 268v50M134 293h58" stroke="#DCE3FF" stroke-opacity=".6" stroke-width="2"/>
+        <circle cx="180" cy="280" r="5" fill="#fff" fill-opacity=".8"/>
+        <path d="M250 240v14" stroke="#DCE3FF" stroke-width="3"/>
+        <rect class="fan" x="212" y="254" width="76" height="6" rx="3" fill="#DCE3FF"/>
+        <circle cx="250" cy="257" r="5" fill="#FFD21F"/>
+        <rect x="318" y="252" width="52" height="20" rx="5" fill="#fff"/>
+        <path d="M324 266h40" stroke="#16275F" stroke-width="2"/>
+        <circle class="blink" cx="362" cy="258" r="2" fill="#25D366"/>
+        <path d="M330 280c2 4-2 6 0 10M344 280c2 4-2 6 0 10M358 280c2 4-2 6 0 10" stroke="#DCE3FF" stroke-opacity=".55" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <rect x="362" y="306" width="14" height="20" rx="3" fill="#DCE3FF"/>
+        <path d="M367 313v3M371 313v3" stroke="#0B1533" stroke-width="1.6"/>
+        <rect x="216" y="318" width="80" height="22" rx="4" fill="#24388A"/>
+        <rect x="226" y="304" width="16" height="14" rx="2" fill="#DCE3FF"/>
+        <!-- lower left: lamp, sofa, outlet -->
+        <path d="M190 352v18" stroke="#DCE3FF" stroke-width="3"/>
+        <path d="M174 384h32l-6-14h-20Z" fill="#FFD21F"/>
+        <path class="glow" d="M174 384h32l40 72H134Z" fill="url(#lamp)"/>
+        <rect x="134" y="408" width="112" height="22" rx="8" fill="#1E40FF"/>
+        <rect x="128" y="424" width="124" height="26" rx="9" fill="#2A4CFF"/>
+        <rect x="140" y="450" width="8" height="6" fill="#0B1533"/><rect x="232" y="450" width="8" height="6" fill="#0B1533"/>
+        <rect x="252" y="398" width="12" height="18" rx="3" fill="#DCE3FF"/>
+        <!-- lower right: fridge, outlet -->
+        <rect x="294" y="376" width="44" height="80" rx="6" fill="#DCE3FF"/>
+        <path d="M294 404h44M330 384v12M330 412v20" stroke="#16275F" stroke-width="2.5" stroke-linecap="round"/>
+        <rect x="358" y="418" width="14" height="18" rx="3" fill="#DCE3FF"/>
+        <!-- copper wiring -->
+        <g fill="none" stroke="#D9733B" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+          <path id="w1" d="M440 330H392V232H250V240"/>
+          <path d="M344 232V252"/>
+          <path d="M392 316H376"/>
+          <path id="w2" d="M392 330V346H190V352"/>
+          <path id="w3" d="M271 346V407H264"/>
+          <path id="w4" d="M392 346V427H372"/>
+          <path id="w5" d="M480 430V470V500"/>
+        </g>
+        <g fill="none" stroke="#FFD21F" stroke-width="4" stroke-linecap="round">
+          <path class="pulse" pathLength="100" d="M440 330H392V232H250V240"/>
+          <path class="pulse d2" pathLength="100" d="M440 330H392V346H190V352"/>
+          <path class="pulse d3" pathLength="100" d="M392 346H271V407H264"/>
+          <path class="pulse d4" pathLength="100" d="M392 346V427H372"/>
+          <path class="pulse d5" pathLength="100" d="M392 232H344V252"/>
+        </g>
+        <!-- ground rod -->
+        <path d="M462 502h36M468 510h24M474 518h12" stroke="#FFD21F" stroke-width="3.5" stroke-linecap="round"/>
+        <!-- breaker panel -->
+        <g>
+          <rect x="430" y="286" width="100" height="148" rx="12" fill="#fff"/>
+          <rect x="442" y="300" width="76" height="120" rx="6" fill="#0B1533"/>
+          <rect x="452" y="309" width="56" height="16" rx="3" fill="#1E40FF"/>
+          <rect x="474" y="312" width="12" height="10" rx="2" fill="#FFD21F"/>
+          <g fill="#DCE3FF">
+            <rect x="452" y="334" width="24" height="14" rx="2"/><rect x="484" y="334" width="24" height="14" rx="2"/>
+            <rect x="452" y="354" width="24" height="14" rx="2"/><rect x="484" y="354" width="24" height="14" rx="2"/>
+            <rect x="452" y="374" width="24" height="14" rx="2"/><rect x="484" y="374" width="24" height="14" rx="2"/>
+            <rect x="452" y="394" width="24" height="14" rx="2"/><rect x="484" y="394" width="24" height="14" rx="2"/>
+          </g>
+          <g fill="#0B1533"><rect x="460" y="337" width="8" height="8" rx="1"/><rect x="492" y="337" width="8" height="8" rx="1"/><rect x="460" y="357" width="8" height="8" rx="1"/><rect x="492" y="357" width="8" height="8" rx="1"/><rect x="460" y="377" width="8" height="8" rx="1"/><rect x="460" y="397" width="8" height="8" rx="1"/><rect x="492" y="397" width="8" height="8" rx="1"/></g>
+          <rect x="484" y="374" width="24" height="14" rx="2" fill="#FFD21F"/>
+          <rect x="492" y="377" width="8" height="8" rx="1" fill="#0B1533"/>
+          <circle class="blink" cx="522" cy="296" r="3" fill="#25D366"/>
+        </g>
+        <!-- bolt badge -->
+        <g class="float">
+          <circle cx="500" cy="170" r="48" fill="#FFD21F"/>
+          <circle cx="500" cy="170" r="60" fill="none" stroke="#FFD21F" stroke-opacity=".35" stroke-width="2"/>
+          <use href="#bolt-brand" x="484" y="140" width="32" height="60" fill="#0B1533"/>
+        </g>
+        <!-- sparks -->
+        <g fill="#FFD21F">
+          <path class="twinkle" d="M420 120l4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/>
+          <path class="twinkle t2" d="M110 180l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/>
+          <path class="twinkle t3" d="M560 250l3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="hero-foot">
+    <div class="wrap">
+      <span><b>Residencial</b> · Comercial · Industrial</span>
+      <span>Diagnóstico de fallas desde <b>$70.000</b></span>
+      <span>Barrancabermeja, Santander</span>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="sec" id="servicios" aria-labelledby="h-svc">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-svc" class="rv">Servicios eléctricos de principio a fin.</h2>
+      <p class="rv d1">Instalación, montaje, mantenimiento y puesta en servicio. Desde un tomacorriente hasta el tablero de una bodega, cada trabajo se hace con materiales adecuados y pensando en tu seguridad.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="card svc-main rv">
+        <span class="lead-tag">Nuestro fuerte</span>
+        <div class="ico"><svg aria-hidden="true"><use href="#i-house"/></svg></div>
+        <h3>Instalaciones eléctricas residenciales</h3>
+        <p>Casas y apartamentos: cableado nuevo, ampliaciones, tomas e interruptores, iluminación, tableros y circuitos dedicados para aire acondicionado. Tu hogar con energía estable y segura.</p>
+        <div class="chips"><span>Instalación</span><span>Ampliaciones</span><span>Tableros</span><span>Aire acondicionado</span></div>
+        <div class="mini" aria-hidden="true">
+          <svg viewBox="0 0 420 150">
+            <g fill="none" stroke="#1E40FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 120h400"/>
+              <path d="M40 120V60l60-40 60 40v60"/>
+              <path d="M200 120V70h90v50"/>
+              <path d="M320 120V40h70v80"/>
+            </g>
+            <g fill="none" stroke="#D9733B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M100 120V88M100 88h145V96M245 88h110V60"/>
+            </g>
+            <path class="pulse" pathLength="100" d="M100 120V88h145h110V60" fill="none" stroke="#FFD21F" stroke-width="3.5" stroke-linecap="round"/>
+            <g fill="#FFD21F"><circle cx="100" cy="88" r="5"/><circle cx="245" cy="100" r="6"/><circle cx="355" cy="56" r="6"/></g>
+            <g fill="#fff" fill-opacity=".9"><rect x="86" y="96" width="28" height="24" rx="3"/><rect x="335" y="76" width="16" height="12" rx="2"/><rect x="360" y="76" width="16" height="12" rx="2"/><rect x="335" y="96" width="16" height="12" rx="2"/><rect x="360" y="96" width="16" height="12" rx="2"/></g>
+          </svg>
+        </div>
+      </article>
+      <article class="card rv d1">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-store"/></svg></div>
+        <h3>Instalaciones comerciales</h3>
+        <p>Locales y oficinas: iluminación, tomas para equipos, tableros y adecuaciones para que tu negocio abra y opere sin contratiempos.</p>
+      </article>
+      <article class="card rv d2">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-factory"/></svg></div>
+        <h3>Instalaciones industriales</h3>
+        <p>Montaje de tableros, conexión de motores e iluminación de bodegas, con circuitos ordenados, identificados y seguros.</p>
+      </article>
+      <article class="card rv d1">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-plug"/></svg></div>
+        <h3>Montaje y puesta en servicio</h3>
+        <p>Se instala, se conecta y se prueba. Los equipos y sistemas se entregan funcionando y verificados.</p>
+      </article>
+      <article class="card rv d2">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-wrench"/></svg></div>
+        <h3>Mantenimiento preventivo y correctivo</h3>
+        <p>Revisión de tableros, ajuste de conexiones, mediciones y corrección de fallas para evitar daños y gastos mayores.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUCIONES -->
+<section class="sec dark" id="soluciones" aria-labelledby="h-sol">
+  <div class="wrap sol-grid">
+    <div class="sol-intro">
+      <h2 id="h-sol" class="rv">¿Algo falla en tu instalación? Lo encontramos y lo solucionamos.</h2>
+      <p class="rv d1">Diagnóstico y búsqueda de fallas con equipo de medición. Se identifica la causa real del problema, no solo el síntoma, para que no vuelva a pasar.</p>
+      <div class="promise rv d2">
+        <div class="bolt"><svg viewBox="0 0 87 256" aria-hidden="true"><use href="#bolt-brand" fill="#0B1533"/></svg></div>
+        <div><div class="big">Rápido y económico</div><small>Visita técnica y diagnóstico de fallas: $70.000</small></div>
+      </div>
+      <a class="btn btn-chispa wa-link rv d3" href="https://wa.me/573000000000" target="_blank" rel="noopener" data-msg="Hola CENIEL, tengo una falla eléctrica y necesito un diagnóstico."><svg aria-hidden="true"><use href="#i-wa"/></svg>Reportar una falla</a>
+    </div>
+    <ul class="fails">
+      <li class="fail rv"><span class="fi"><svg aria-hidden="true"><use href="#i-spark"/></svg></span><div><h3>Cortocircuitos</h3><p><svg aria-hidden="true"><use href="#i-arrow"/></svg>Se localiza el punto exacto, se reparan cables y conexiones dañadas y se protege el circuito.</p></div></li>
+      <li class="fail rv d1"><span class="fi"><svg aria-hidden="true"><use href="#i-breaker"/></svg></span><div><h3>Breakers que se disparan</h3><p><svg aria-hidden="true"><use href="#i-arrow"/></svg>Se revisa la carga de cada circuito y el calibre del breaker para corregir la causa.</p></div></li>
+      <li class="fail rv d2"><span class="fi"><svg aria-hidden="true"><use href="#i-flame"/></svg></span><div><h3>Tomas o cables recalentados</h3><p><svg aria-hidden="true"><use href="#i-arrow"/></svg>Cambio de tomas, ajuste de terminales y cableado del calibre correcto.</p></div></li>
+      <li class="fail rv"><span class="fi"><svg aria-hidden="true"><use href="#i-down"/></svg></span><div><h3>Bajones de voltaje</h3><p><svg aria-hidden="true"><use href="#i-arrow"/></svg>Medición de la acometida y del tablero para encontrar conexiones flojas o sobrecargas.</p></div></li>
+      <li class="fail rv d1"><span class="fi"><svg aria-hidden="true"><use href="#i-bulb"/></svg></span><div><h3>Luces que parpadean</h3><p><svg aria-hidden="true"><use href="#i-arrow"/></svg>Revisión de empalmes, interruptores y luminarias hasta dejar la iluminación estable.</p></div></li>
+      <li class="fail rv d2"><span class="fi"><svg aria-hidden="true"><use href="#i-search"/></svg></span><div><h3>Fallas sin causa clara</h3><p><svg aria-hidden="true"><use href="#i-arrow"/></svg>Búsqueda de fallas paso a paso, con explicación clara de lo encontrado y del arreglo.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PRECIOS -->
+<section class="sec mist on-light" id="precios" aria-labelledby="h-pre">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-pre" class="rv">Precios claros, sin sorpresas.</h2>
+      <p class="rv d1">Los trabajos más solicitados con su valor de referencia. Así sabes desde antes cuánto puede costar lo que necesitas.</p>
+    </div>
+    <div class="price-grid">
+      <article class="price feat rv">
+        <div class="row"><span class="ico"><svg aria-hidden="true"><use href="#i-search"/></svg></span><h3>Visita técnica y diagnóstico de fallas</h3></div>
+        <p>Revisión en sitio, medición y recomendación de la solución.</p>
+        <div class="amt"><span class="val" data-count="70000">$70.000</span></div>
+      </article>
+      <article class="price rv d1">
+        <div class="row"><span class="ico"><svg aria-hidden="true"><use href="#i-outlet"/></svg></span><h3>Instalación o cambio de tomacorriente o interruptor</h3></div>
+        <div class="amt"><span class="from">Desde</span><span class="val" data-count="35000">$35.000</span><span class="unit">por punto</span></div>
+      </article>
+      <article class="price rv d2">
+        <div class="row"><span class="ico"><svg aria-hidden="true"><use href="#i-plug"/></svg></span><h3>Punto eléctrico nuevo (toma o salida de luz)</h3></div>
+        <div class="amt"><span class="from">Desde</span><span class="val" data-count="95000">$95.000</span></div>
+      </article>
+      <article class="price rv">
+        <div class="row"><span class="ico"><svg aria-hidden="true"><use href="#i-bulb"/></svg></span><h3>Instalación de lámparas o luminarias LED</h3></div>
+        <div class="amt"><span class="from">Desde</span><span class="val" data-count="45000">$45.000</span></div>
+      </article>
+      <article class="price rv d1">
+        <div class="row"><span class="ico"><svg aria-hidden="true"><use href="#i-fan"/></svg></span><h3>Instalación de ventilador de techo</h3></div>
+        <div class="amt"><span class="val" data-count="90000">$90.000</span></div>
+      </article>
+      <article class="price rv d2">
+        <div class="row"><span class="ico"><svg aria-hidden="true"><use href="#i-wrench"/></svg></span><h3>Mantenimiento preventivo residencial</h3></div>
+        <div class="amt"><span class="val" data-count="180000">$180.000</span></div>
+      </article>
+    </div>
+
+    <details class="catalog">
+      <summary><span class="more">Ver catálogo completo</span><span class="less">Ocultar catálogo</span><svg aria-hidden="true"><use href="#i-chev"/></svg></summary>
+      <ul class="cat-list">
+        <li><span>Circuito dedicado para aire acondicionado</span><b><small>Desde</small>$250.000</b></li>
+        <li><span>Cambio de tablero o breakers</span><b><small>Desde</small>$280.000</b></li>
+        <li><span>Acometida residencial</span><b><small>Desde</small>$380.000</b></li>
+        <li><span>Sistema de puesta a tierra</span><b><small>Desde</small>$450.000</b></li>
+        <li><span>Instalación eléctrica de vivienda completa</span><b class="q">Cotización según planos</b></li>
+        <li><span>Montaje comercial o industrial</span><b class="q">Cotización según proyecto</b></li>
+      </ul>
+    </details>
+    <p class="note"><svg aria-hidden="true"><use href="#i-info"/></svg>Precios de referencia en pesos colombianos; el valor final se confirma tras la visita.</p>
+  </div>
+</section>
+
+<!-- NORMATIVIDAD -->
+<section class="norma" id="normatividad" aria-labelledby="h-norma">
+  <svg class="norma-bg" aria-hidden="true"><rect width="100%" height="100%" fill="url(#circ)"/></svg>
+  <div class="wrap">
+    <div class="rv">
+      <h2 id="h-norma">Trabajos conforme a la norma.</h2>
+      <p>Instalaciones seguras, garantizadas y listas para certificar.</p>
+    </div>
+    <div class="badge rv d1">
+      <svg class="seal" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="#FFD21F"/><circle cx="40" cy="40" r="28" fill="none" stroke="#0B1533" stroke-width="2" stroke-dasharray="3 4"/><use href="#bolt-brand" x="31" y="20" width="18" height="40" fill="#0B1533"/></svg>
+      <div><b>RETIE</b><span>Reglamento Técnico de Instalaciones Eléctricas</span></div>
+    </div>
+    <div class="badge rv d2">
+      <svg class="seal" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="36" fill="#fff"/><circle cx="40" cy="40" r="28" fill="none" stroke="#1E40FF" stroke-width="2" stroke-dasharray="3 4"/><path d="M28 41l8 8 16-17" fill="none" stroke="#1E40FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><b>NTC 2050</b><span>Código Eléctrico Colombiano</span></div>
+    </div>
+    <p class="fine"><svg aria-hidden="true"><use href="#i-info"/></svg>Formación técnica y tecnológica en electricidad industrial, con capacitación constante en normatividad. La certificación de la instalación la expide un organismo de inspección acreditado.</p>
+  </div>
+</section>
+
+<!-- SEGURIDAD -->
+<section class="sec on-light" id="seguridad" aria-labelledby="h-seg">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-seg" class="rv">Seguridad eléctrica en casa.</h2>
+      <p class="rv d1">Hábitos sencillos que evitan incendios, daños en tus equipos y accidentes. Compártelos con tu familia.</p>
+    </div>
+    <div class="safe-grid">
+      <div class="tips">
+        <div class="tip rv"><span class="ico"><svg aria-hidden="true"><use href="#i-multi"/></svg></span><div><h3>No sobrecargues multitomas</h3><p>Evita conectar equipos de alto consumo en la misma regleta o extensión.</p></div></div>
+        <div class="tip rv d1"><span class="ico"><svg aria-hidden="true"><use href="#i-breaker"/></svg></span><div><h3>Breakers del calibre correcto</h3><p>Un breaker más grande de lo debido no protege el cable y puede causar incendios.</p></div></div>
+        <div class="tip rv"><span class="ico"><svg aria-hidden="true"><use href="#i-ground"/></svg></span><div><h3>Polo a tierra</h3><p>Protege a las personas y a los equipos ante descargas y fugas de corriente.</p></div></div>
+        <div class="tip rv d1"><span class="ico"><svg aria-hidden="true"><use href="#i-tape"/></svg></span><div><h3>Nada de empalmes con cinta</h3><p>Ni cables expuestos. Los empalmes deben ir en cajas y con conectores adecuados.</p></div></div>
+        <div class="tip rv"><span class="ico"><svg aria-hidden="true"><use href="#i-drop"/></svg></span><div><h3>Nunca con las manos mojadas</h3><p>No manipules tomas, enchufes ni equipos eléctricos con humedad en manos o pies.</p></div></div>
+        <div class="tip rv d1"><span class="ico"><svg aria-hidden="true"><use href="#i-cal"/></svg></span><div><h3>Revisa tu instalación</h3><p>Haz una revisión cada cierto tiempo y que siempre la haga una persona competente.</p></div></div>
+      </div>
+      <aside class="alert rv d2" aria-labelledby="h-alert">
+        <svg class="warn-bg" aria-hidden="true"><use href="#i-warn"/></svg>
+        <h3 id="h-alert">Señales de alerta</h3>
+        <p>Si notas alguna de estas, desconecta lo que puedas y pide una revisión.</p>
+        <ul>
+          <li><svg aria-hidden="true"><use href="#i-flame"/></svg>Olor a quemado</li>
+          <li><svg aria-hidden="true"><use href="#i-breaker"/></svg>Breakers que saltan</li>
+          <li><svg aria-hidden="true"><use href="#i-spark"/></svg>Tomas calientes o con chispa</li>
+          <li><svg aria-hidden="true"><use href="#i-bulb"/></svg>Luces que parpadean</li>
+        </ul>
+        <a class="btn wa-link" href="https://wa.me/573000000000" target="_blank" rel="noopener" data-msg="Hola CENIEL, noté una señal de alerta en mi instalación y necesito una revisión."><svg aria-hidden="true"><use href="#i-wa"/></svg>Pedir revisión</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- PROYECTOS -->
+<section class="sec mist on-light" id="proyectos" aria-labelledby="h-proy">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-proy" class="rv">Proyectos.</h2>
+      <p class="rv d1">Imágenes de referencia: aquí irán tus trabajos. Cada categoría mostrará fotos reales de instalaciones terminadas.</p>
+    </div>
+    <div class="proj-grid">
+      <article class="proj rv">
+        <div class="scene">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de sala iluminada con lámparas colgantes">
+            <rect width="400" height="300" fill="#DCE3FF"/>
+            <rect y="230" width="400" height="70" fill="#C6D1FA"/>
+            <rect x="250" y="60" width="100" height="120" rx="6" fill="#fff"/><path d="M300 60v120M250 120h100" stroke="#DCE3FF" stroke-width="4"/>
+            <g stroke="#0B1533" stroke-width="3"><path d="M90 0v70M160 0v50M230 0v80"/></g>
+            <g fill="#0B1533"><path d="M70 70h40l-8-18H78Z"/><path d="M140 50h40l-8-18h-24Z"/><path d="M210 80h40l-8-18h-24Z"/></g>
+            <g fill="#FFD21F"><path d="M70 70h40l30 90H40Z" opacity=".35"/><path d="M140 50h40l30 90H110Z" opacity=".25"/><path d="M210 80h40l30 90H180Z" opacity=".3"/></g>
+            <rect x="50" y="190" width="180" height="40" rx="12" fill="#1E40FF"/><rect x="40" y="212" width="200" height="34" rx="12" fill="#1530C7"/>
+            <rect x="320" y="200" width="16" height="22" rx="4" fill="#fff"/><path d="M326 207v4M330 207v4" stroke="#0B1533" stroke-width="2"/>
+            <path d="M0 270h400" stroke="#D9733B" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+          </svg>
+          <span class="ref">Imagen de referencia</span>
+        </div>
+        <div class="body"><span class="tag">Residencial</span><h3 style="margin-top:10px">Iluminación de sala y comedor</h3><p>Salidas de luz nuevas, lámparas colgantes y tomas.</p></div>
+      </article>
+      <article class="proj rv d1">
+        <div class="scene">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de fachada de local comercial con iluminación">
+            <rect width="400" height="300" fill="#0B1533"/>
+            <rect x="40" y="70" width="320" height="230" fill="#16275F"/>
+            <rect x="40" y="40" width="320" height="40" rx="6" fill="#1E40FF"/>
+            <g fill="#fff"><rect x="150" y="52" width="100" height="16" rx="8"/></g>
+            <g><path d="M40 80h40l-6 26H34Z" fill="#fff"/><path d="M80 80h40l-6 26H74Z" fill="#1E40FF"/><path d="M120 80h40l-6 26h-40Z" fill="#fff"/><path d="M160 80h40l-6 26h-40Z" fill="#1E40FF"/><path d="M200 80h40l-6 26h-40Z" fill="#fff"/><path d="M240 80h40l-6 26h-40Z" fill="#1E40FF"/><path d="M280 80h40l-6 26h-40Z" fill="#fff"/><path d="M320 80h40l-6 26h-40Z" fill="#1E40FF"/></g>
+            <rect x="64" y="130" width="160" height="130" rx="6" fill="#DCE3FF"/>
+            <path d="M70 136h148" stroke="#FFD21F" stroke-width="5" stroke-linecap="round"/>
+            <path d="M70 140h148l30 120H40Z" fill="#FFD21F" opacity=".22"/>
+            <g fill="#1E40FF"><rect x="84" y="200" width="36" height="50" rx="4"/><rect x="132" y="180" width="36" height="70" rx="4"/><rect x="180" y="214" width="26" height="36" rx="4"/></g>
+            <rect x="250" y="130" width="86" height="170" rx="6" fill="#0B1533"/><circle cx="320" cy="220" r="4" fill="#FFD21F"/>
+            <circle cx="350" cy="30" r="6" fill="#FFD21F"/>
+          </svg>
+          <span class="ref">Imagen de referencia</span>
+        </div>
+        <div class="body"><span class="tag">Comercial</span><h3 style="margin-top:10px">Adecuación de local</h3><p>Iluminación de vitrina, tomas para equipos y tablero.</p></div>
+      </article>
+      <article class="proj rv d2">
+        <div class="scene">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de bodega industrial con luminarias y tablero">
+            <rect width="400" height="300" fill="#1E40FF"/>
+            <path d="M0 60 200 10 400 60" fill="none" stroke="#DCE3FF" stroke-width="6"/>
+            <g stroke="#DCE3FF" stroke-opacity=".5" stroke-width="3"><path d="M60 45v255M200 10v290M340 45v255"/></g>
+            <g stroke="#0B1533" stroke-width="2"><path d="M110 40v34M270 40v34"/></g>
+            <g fill="#0B1533"><path d="M90 74h40l8 14H82Z"/><path d="M250 74h40l8 14h-56Z"/></g>
+            <g fill="#FFD21F"><path d="M82 88h56l40 140H42Z" opacity=".28"/><path d="M242 88h56l40 140H202Z" opacity=".28"/></g>
+            <rect y="250" width="400" height="50" fill="#1530C7"/>
+            <rect x="70" y="140" width="80" height="110" rx="6" fill="#fff"/><rect x="80" y="152" width="60" height="86" rx="3" fill="#0B1533"/>
+            <g fill="#DCE3FF"><rect x="88" y="160" width="20" height="10" rx="2"/><rect x="112" y="160" width="20" height="10" rx="2"/><rect x="88" y="176" width="20" height="10" rx="2"/><rect x="112" y="176" width="20" height="10" rx="2" fill="#FFD21F"/><rect x="88" y="192" width="20" height="10" rx="2"/><rect x="112" y="192" width="20" height="10" rx="2"/></g>
+            <path d="M150 210h70v20" fill="none" stroke="#D9733B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="215" y="200" width="110" height="50" rx="12" fill="#0B1533"/><circle cx="240" cy="225" r="14" fill="#DCE3FF"/><circle cx="240" cy="225" r="5" fill="#0B1533"/>
+            <g stroke="#DCE3FF" stroke-width="3"><path d="M266 212v26M278 212v26M290 212v26M302 212v26"/></g>
+          </svg>
+          <span class="ref">Imagen de referencia</span>
+        </div>
+        <div class="body"><span class="tag">Industrial</span><h3 style="margin-top:10px">Tablero y motor en bodega</h3><p>Montaje de tablero, conexión de motor e iluminación.</p></div>
+      </article>
+      <article class="proj rv d3">
+        <div class="scene">
+          <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de multímetro midiendo un tablero abierto">
+            <rect width="400" height="300" fill="#FBE7DB"/>
+            <rect x="40" y="40" width="170" height="220" rx="12" fill="#0B1533"/>
+            <rect x="56" y="58" width="138" height="184" rx="6" fill="#16275F"/>
+            <g fill="#DCE3FF"><rect x="70" y="74" width="50" height="22" rx="3"/><rect x="130" y="74" width="50" height="22" rx="3"/><rect x="70" y="106" width="50" height="22" rx="3"/><rect x="130" y="106" width="50" height="22" rx="3"/><rect x="70" y="138" width="50" height="22" rx="3"/><rect x="130" y="138" width="50" height="22" rx="3"/><rect x="70" y="170" width="50" height="22" rx="3"/></g>
+            <rect x="130" y="170" width="50" height="22" rx="3" fill="#FFD21F"/>
+            <path d="M155 192c0 40 60 30 90 40" fill="none" stroke="#D9733B" stroke-width="4" stroke-linecap="round"/>
+            <path d="M95 192c0 70 120 60 150 50" fill="none" stroke="#0B1533" stroke-width="4" stroke-linecap="round"/>
+            <rect x="240" y="80" width="110" height="180" rx="18" fill="#FFD21F"/>
+            <rect x="256" y="98" width="78" height="44" rx="6" fill="#0B1533"/>
+            <path d="M266 126h8l4-10 6 18 5-8h8" fill="none" stroke="#25D366" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="295" cy="190" r="26" fill="#0B1533"/><path d="M295 190l12-14" stroke="#FFD21F" stroke-width="4" stroke-linecap="round"/>
+            <g fill="#0B1533"><circle cx="268" cy="238" r="6"/><circle cx="322" cy="238" r="6"/></g>
+          </svg>
+          <span class="ref">Imagen de referencia</span>
+        </div>
+        <div class="body"><span class="tag">Mantenimiento</span><h3 style="margin-top:10px">Revisión preventiva de tablero</h3><p>Medición, ajuste de conexiones y cambio de breakers.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ALIADOS -->
+<section class="sec on-light" id="aliados" aria-labelledby="h-ali">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-ali" class="rv">Aliados que suman.</h2>
+      <p class="rv d1">Respaldo gremial y acceso a material eléctrico de buena calidad a mejor precio para tu obra.</p>
+    </div>
+    <div class="ally-grid">
+      <article class="ally rv">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-users"/></svg></span>
+        <h3>Asociación de electricistas</h3>
+        <p>Miembro de una asociación de electricistas de la zona: un gremio que comparte buenas prácticas, actualización en normatividad y respaldo entre colegas.</p>
+        <span class="pending"><svg width="16" height="16" aria-hidden="true"><use href="#i-info"/></svg>Nombre por confirmar</span>
+        <svg class="net" viewBox="0 0 400 120" aria-hidden="true">
+          <g fill="none" stroke="#C5D0F2" stroke-width="2" stroke-linecap="round"><path d="M40 80 120 40 200 76 280 34 360 70M120 40l40 60 40-24M280 34l20 66 60-30M40 80l60 24 60-4"/></g>
+          <path class="trace" d="M40 80 120 40 200 76 280 34 360 70" fill="none" stroke="#1E40FF" stroke-width="2.5" stroke-linecap="round"/>
+          <g fill="#fff" stroke="#1E40FF" stroke-width="3"><circle cx="40" cy="80" r="8"/><circle cx="120" cy="40" r="8"/><circle cx="280" cy="34" r="8"/><circle cx="360" cy="70" r="8"/><circle cx="160" cy="100" r="6"/><circle cx="300" cy="100" r="6"/><circle cx="100" cy="104" r="6"/></g>
+          <circle cx="200" cy="76" r="16" fill="#1E40FF"/><use href="#bolt-brand" x="193" y="63" width="14" height="26" fill="#FFD21F"/>
+        </svg>
+      </article>
+      <article class="ally conv rv d1">
+        <span class="ico"><svg aria-hidden="true"><use href="#i-box"/></svg></span>
+        <h3>Convenio de suministro de materiales eléctricos</h3>
+        <p>Compra el material de tu trabajo con descuento en el proveedor aliado. Muestra de cómo funcionaría:</p>
+        <ul class="steps">
+          <li><svg aria-hidden="true"><use href="#i-chat"/></svg><b>Lista de materiales</b>Recibes la lista exacta de lo que necesita tu trabajo.</li>
+          <li><svg aria-hidden="true"><use href="#i-tag"/></svg><b>Descuento aliado</b>La presentas en el proveedor del convenio.</li>
+          <li><svg aria-hidden="true"><use href="#i-cart"/></svg><b>Compra directa</b>Pagas el material tú mismo, con precio preferencial.</li>
+        </ul>
+        <span class="pending"><svg width="16" height="16" aria-hidden="true"><use href="#i-info"/></svg>Proveedor por confirmar</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="sec contact" id="contacto" aria-labelledby="h-con">
+  <svg class="hero-bg" aria-hidden="true"><rect width="100%" height="100%" fill="url(#circ)"/></svg>
+  <div class="wrap contact-grid">
+    <div class="intro">
+      <h2 id="h-con" class="rv">Cuéntanos qué necesitas.</h2>
+      <p class="rv d1">Llena el formulario y se abre WhatsApp con tu mensaje listo para enviar. Respuesta directa, sin intermediarios.</p>
+      <ul class="c-list">
+        <li class="rv d1"><span class="ci"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><div><b><a class="wa-link" href="https://wa.me/573000000000" target="_blank" rel="noopener" data-msg="Hola CENIEL, quiero hacer una consulta." id="waNum">+57 300 000 0000</a></b><small>Número de ejemplo: se reemplaza por el número real.</small></div></li>
+        <li class="rv d2"><span class="ci"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><div><b>Zona de cobertura</b><small>Corregimiento El Centro, Barrancabermeja, Santander, y alrededores.</small></div></li>
+        <li class="rv d3"><span class="ci"><svg aria-hidden="true"><use href="#i-clock"/></svg></span><div><b>Visita técnica</b><small>Agenda por WhatsApp; el valor final se confirma tras la visita.</small></div></li>
+      </ul>
+    </div>
+    <form class="form rv d1" id="form" novalidate action="https://wa.me/573000000000" method="get" target="_blank">
+      <h3>Solicita tu cotización</h3>
+      <p>Todos los campos marcados con * son obligatorios.</p>
+      <div class="f2">
+        <div class="field"><label for="f-nombre">Nombre *</label><input id="f-nombre" name="nombre" autocomplete="name" required placeholder="Tu nombre"></div>
+        <div class="field"><label for="f-barrio">Barrio o sector *</label><input id="f-barrio" name="barrio" required placeholder="Ej.: El Centro"></div>
+      </div>
+      <div class="field"><label for="f-servicio">Servicio</label>
+        <select id="f-servicio" name="servicio">
+          <option>Instalación residencial</option>
+          <option>Instalación comercial</option>
+          <option>Instalación industrial</option>
+          <option>Montaje y puesta en servicio</option>
+          <option>Mantenimiento preventivo o correctivo</option>
+          <option>Diagnóstico de una falla</option>
+          <option>Otro</option>
+        </select>
+      </div>
+      <div class="field"><label for="f-msg">Mensaje</label><textarea id="f-msg" name="mensaje" placeholder="Describe brevemente lo que necesitas"></textarea></div>
+      <p class="err" id="f-err" role="alert"></p>
+      <button class="btn" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Enviar por WhatsApp</button>
+      <p class="fine">Se abrirá WhatsApp con tu mensaje. Nada se guarda en esta página.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr-grid">
+      <div>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="50 40 880 280" class="footer-logo" role="img" aria-label="CENIEL, Servicios y Soluciones Eléctricas"><path d="M151.3 224.4Q129.51 224.4 113.89 216.81Q98.28 209.22 88.16 196.79Q78.03 184.36 73.19 169.84Q68.36 155.32 68.36 141.68V136.84Q68.36 121.66 73.31 107.03Q78.26 92.4 88.49 80.52Q98.72 68.63 114.11 61.59Q129.51 54.56 150.2 54.56Q172.2 54.56 189.25 62.81Q206.3 71.06 216.64 85.91Q226.98 100.76 228.74 120.34H187.82Q186.28 111.98 181.22 105.82Q176.16 99.66 168.24 96.25Q160.32 92.84 150.2 92.84Q140.74 92.84 133.15 96.14Q125.56 99.44 120.39 105.49Q115.22 111.54 112.47 120.12Q109.72 128.7 109.72 139.48Q109.72 150.26 112.47 158.84Q115.22 167.42 120.61 173.58Q126.0 179.74 133.7 182.93Q141.4 186.12 151.3 186.12Q166.7 186.12 177.37 178.64Q188.04 171.16 190.24 158.62H231.16Q229.18 176.66 219.06 191.62Q208.94 206.58 191.78 215.49Q174.62 224.4 151.3 224.4ZM256.68 220.0V59.40H296.28V220.0ZM291.88 220.0V186.56H359.64V220.0ZM291.88 155.1V121.66H355.02V155.1ZM291.88 92.84V59.40H358.32V92.84ZM390.88 220.0V59.40H457.98L511.44 187.44H519.14L514.74 191.4V59.40H553.02V220.0H485.48L432.02 91.96H424.32L428.72 88.0V220.0ZM666.98 220.0V59.40H706.58V220.0ZM702.18 220.0V186.56H769.94V220.0ZM702.18 155.1V121.66H765.32V155.1ZM702.18 92.84V59.40H768.62V92.84ZM801.18 220.0V59.40H842.10V220.0ZM837.7 220.0V184.36H902.82V220.0Z" fill="#FFFFFF"/><path d="M599.44,59.40 L632.44,59.40 L615.50,119.90 L637.94,119.90 L596.58,221.76 L606.04,154.00 L583.38,154.00 Z" fill="#FFD21F"/><path d="M73.35 300.38Q70.43 300.38 68.28 299.47Q66.13 298.56 64.91 296.82Q63.70 295.08 63.60 292.60H68.04Q68.15 293.92 68.86 294.80Q69.57 295.67 70.74 296.11Q71.90 296.54 73.32 296.54Q74.80 296.54 75.94 296.08Q77.08 295.62 77.72 294.81Q78.36 293.99 78.36 292.91Q78.36 291.93 77.80 291.29Q77.23 290.65 76.21 290.20Q75.19 289.75 73.82 289.41L70.97 288.67Q67.82 287.86 66.05 286.22Q64.29 284.59 64.29 281.92Q64.29 279.69 65.49 278.02Q66.69 276.35 68.76 275.43Q70.84 274.51 73.47 274.51Q76.15 274.51 78.18 275.44Q80.20 276.37 81.34 278.01Q82.48 279.64 82.53 281.74H78.16Q77.99 280.12 76.72 279.23Q75.44 278.34 73.40 278.34Q71.99 278.34 70.96 278.77Q69.94 279.20 69.39 279.95Q68.85 280.69 68.85 281.65Q68.85 282.70 69.50 283.37Q70.15 284.05 71.13 284.45Q72.12 284.86 73.13 285.11L75.48 285.72Q76.88 286.06 78.20 286.61Q79.51 287.17 80.57 288.02Q81.62 288.87 82.25 290.09Q82.87 291.30 82.87 292.94Q82.87 295.15 81.74 296.83Q80.61 298.51 78.48 299.45Q76.36 300.38 73.35 300.38ZM92.28 300.0V274.85H108.62V278.65H96.79V285.43H107.74V289.18H96.79V296.20H108.69V300.0ZM118.49 300.0V274.85H127.89Q130.77 274.85 132.75 275.86Q134.72 276.88 135.73 278.69Q136.74 280.50 136.74 282.90Q136.74 285.30 135.72 287.07Q134.70 288.84 132.71 289.80Q130.72 290.76 127.82 290.76H121.10V287.03H127.23Q128.93 287.03 130.01 286.55Q131.09 286.07 131.61 285.14Q132.14 284.22 132.14 282.90Q132.14 281.55 131.61 280.60Q131.09 279.64 130.00 279.14Q128.91 278.63 127.19 278.63H122.99V300.0ZM132.63 300.0 126.52 288.59H131.45L137.67 300.0ZM153.58 300.0 144.62 274.85H149.57L154.02 287.91Q154.65 289.87 155.37 292.43Q156.10 294.98 156.94 298.21H156.00Q156.84 294.93 157.54 292.40Q158.24 289.87 158.85 287.91L163.17 274.85H168.10L159.29 300.0ZM181.24 274.85V300.0H176.73V274.85ZM202.29 300.33Q198.99 300.33 196.39 298.80Q193.79 297.26 192.29 294.38Q190.79 291.49 190.79 287.44Q190.79 283.37 192.30 280.48Q193.81 277.58 196.41 276.05Q199.02 274.51 202.29 274.51Q204.35 274.51 206.15 275.10Q207.95 275.68 209.36 276.80Q210.77 277.92 211.68 279.54Q212.59 281.16 212.89 283.22H208.35Q208.13 282.09 207.60 281.23Q207.07 280.37 206.28 279.77Q205.48 279.17 204.49 278.86Q203.49 278.55 202.36 278.55Q200.30 278.55 198.71 279.58Q197.11 280.62 196.21 282.61Q195.31 284.59 195.31 287.44Q195.31 290.33 196.22 292.30Q197.13 294.27 198.73 295.29Q200.32 296.30 202.35 296.30Q203.48 296.30 204.47 295.99Q205.47 295.67 206.27 295.08Q207.07 294.48 207.61 293.61Q208.15 292.74 208.35 291.62H212.91Q212.66 293.43 211.80 295.01Q210.95 296.59 209.57 297.78Q208.18 298.98 206.35 299.66Q204.52 300.33 202.29 300.33ZM226.83 274.85V300.0H222.32V274.85ZM247.93 300.33Q244.63 300.33 242.01 298.80Q239.40 297.26 237.89 294.38Q236.38 291.49 236.38 287.44Q236.38 283.37 237.89 280.48Q239.40 277.58 242.01 276.05Q244.63 274.51 247.93 274.51Q251.23 274.51 253.83 276.05Q256.44 277.58 257.95 280.48Q259.46 283.37 259.46 287.44Q259.46 291.49 257.95 294.38Q256.44 297.28 253.83 298.81Q251.23 300.33 247.93 300.33ZM247.93 296.30Q249.98 296.30 251.55 295.28Q253.13 294.26 254.03 292.27Q254.92 290.29 254.92 287.44Q254.92 284.55 254.03 282.57Q253.13 280.59 251.55 279.57Q249.98 278.55 247.93 278.55Q245.88 278.55 244.29 279.58Q242.70 280.61 241.80 282.59Q240.90 284.57 240.90 287.44Q240.90 290.29 241.80 292.27Q242.70 294.24 244.29 295.27Q245.88 296.30 247.93 296.30ZM277.83 300.38Q274.91 300.38 272.76 299.47Q270.61 298.56 269.40 296.82Q268.18 295.08 268.08 292.60H272.52Q272.64 293.92 273.35 294.80Q274.05 295.67 275.22 296.11Q276.38 296.54 277.80 296.54Q279.29 296.54 280.42 296.08Q281.56 295.62 282.20 294.81Q282.85 293.99 282.85 292.91Q282.85 291.93 282.28 291.29Q281.72 290.65 280.69 290.20Q279.67 289.75 278.31 289.41L275.45 288.67Q272.30 287.86 270.54 286.22Q268.77 284.59 268.77 281.92Q268.77 279.69 269.97 278.02Q271.17 276.35 273.24 275.43Q275.32 274.51 277.95 274.51Q280.64 274.51 282.66 275.44Q284.69 276.37 285.82 278.01Q286.96 279.64 287.01 281.74H282.64Q282.47 280.12 281.20 279.23Q279.93 278.34 277.88 278.34Q276.47 278.34 275.45 278.77Q274.43 279.20 273.88 279.95Q273.33 280.69 273.33 281.65Q273.33 282.70 273.98 283.37Q274.63 284.05 275.61 284.45Q276.60 284.86 277.61 285.11L279.96 285.72Q281.36 286.06 282.68 286.61Q283.99 287.17 285.05 288.02Q286.10 288.87 286.73 290.09Q287.35 291.30 287.35 292.94Q287.35 295.15 286.22 296.83Q285.09 298.51 282.96 299.45Q280.84 300.38 277.83 300.38ZM318.34 300.0V290.26L309.06 274.85H314.33L318.82 282.78Q319.53 284.03 320.08 285.21Q320.64 286.39 321.23 288.10H320.05Q320.62 286.38 321.17 285.18Q321.72 283.98 322.39 282.78L326.80 274.85H332.03L322.85 290.26V300.0ZM363.50 300.38Q360.58 300.38 358.42 299.47Q356.27 298.56 355.06 296.82Q353.84 295.08 353.74 292.60H358.18Q358.30 293.92 359.01 294.80Q359.72 295.67 360.88 296.11Q362.04 296.54 363.46 296.54Q364.95 296.54 366.09 296.08Q367.22 295.62 367.87 294.81Q368.51 293.99 368.51 292.91Q368.51 291.93 367.94 291.29Q367.38 290.65 366.36 290.20Q365.33 289.75 363.97 289.41L361.12 288.67Q357.96 287.86 356.20 286.22Q354.43 284.59 354.43 281.92Q354.43 279.69 355.63 278.02Q356.83 276.35 358.91 275.43Q360.98 274.51 363.61 274.51Q366.30 274.51 368.32 275.44Q370.35 276.37 371.49 278.01Q372.62 279.64 372.68 281.74H368.30Q368.14 280.12 366.86 279.23Q365.59 278.34 363.55 278.34Q362.13 278.34 361.11 278.77Q360.09 279.20 359.54 279.95Q358.99 280.69 358.99 281.65Q358.99 282.70 359.64 283.37Q360.29 284.05 361.28 284.45Q362.26 284.86 363.28 285.11L365.62 285.72Q367.02 286.06 368.34 286.61Q369.65 287.17 370.71 288.02Q371.76 288.87 372.39 290.09Q373.01 291.30 373.01 292.94Q373.01 295.15 371.88 296.83Q370.75 298.51 368.63 299.45Q366.50 300.38 363.50 300.38ZM393.19 300.33Q389.88 300.33 387.27 298.80Q384.65 297.26 383.14 294.38Q381.63 291.49 381.63 287.44Q381.63 283.37 383.14 280.48Q384.65 277.58 387.27 276.05Q389.88 274.51 393.19 274.51Q396.48 274.51 399.09 276.05Q401.70 277.58 403.21 280.48Q404.72 283.37 404.72 287.44Q404.72 291.49 403.21 294.38Q401.70 297.28 399.09 298.81Q396.48 300.33 393.19 300.33ZM393.19 296.30Q395.23 296.30 396.81 295.28Q398.39 294.26 399.28 292.27Q400.18 290.29 400.18 287.44Q400.18 284.55 399.28 282.57Q398.39 280.59 396.81 279.57Q395.23 278.55 393.19 278.55Q391.13 278.55 389.55 279.58Q387.96 280.61 387.06 282.59Q386.15 284.57 386.15 287.44Q386.15 290.29 387.06 292.27Q387.96 294.24 389.55 295.27Q391.13 296.30 393.19 296.30ZM414.27 300.0V274.85H418.77V296.20H429.87V300.0ZM449.28 300.37Q446.21 300.37 443.91 299.21Q441.62 298.05 440.35 296.00Q439.09 293.95 439.09 291.27V274.85H443.59V290.90Q443.59 292.47 444.29 293.70Q444.99 294.93 446.27 295.63Q447.54 296.33 449.28 296.33Q451.02 296.33 452.29 295.63Q453.56 294.93 454.26 293.70Q454.96 292.47 454.96 290.90V274.85H459.47V291.27Q459.47 293.95 458.20 296.00Q456.92 298.05 454.64 299.21Q452.35 300.37 449.28 300.37ZM480.51 300.33Q477.20 300.33 474.60 298.80Q472.01 297.26 470.50 294.38Q469.00 291.49 469.00 287.44Q469.00 283.37 470.51 280.48Q472.02 277.58 474.63 276.05Q477.24 274.51 480.51 274.51Q482.57 274.51 484.37 275.10Q486.16 275.68 487.57 276.80Q488.98 277.92 489.89 279.54Q490.80 281.16 491.11 283.22H486.57Q486.35 282.09 485.82 281.23Q485.29 280.37 484.49 279.77Q483.70 279.17 482.70 278.86Q481.71 278.55 480.58 278.55Q478.52 278.55 476.92 279.58Q475.33 280.62 474.43 282.61Q473.52 284.59 473.52 287.44Q473.52 290.33 474.44 292.30Q475.35 294.27 476.94 295.29Q478.54 296.30 480.56 296.30Q481.69 296.30 482.69 295.99Q483.68 295.67 484.48 295.08Q485.29 294.48 485.83 293.61Q486.37 292.74 486.57 291.62H491.12Q490.87 293.43 490.02 295.01Q489.17 296.59 487.78 297.78Q486.40 298.98 484.57 299.66Q482.74 300.33 480.51 300.33ZM505.04 274.85V300.0H500.54V274.85ZM526.15 300.33Q522.84 300.33 520.23 298.80Q517.61 297.26 516.10 294.38Q514.59 291.49 514.59 287.44Q514.59 283.37 516.10 280.48Q517.61 277.58 520.23 276.05Q522.84 274.51 526.15 274.51Q529.44 274.51 532.05 276.05Q534.66 277.58 536.17 280.48Q537.68 283.37 537.68 287.44Q537.68 291.49 536.17 294.38Q534.66 297.28 532.05 298.81Q529.44 300.33 526.15 300.33ZM526.15 296.30Q528.19 296.30 529.77 295.28Q531.35 294.26 532.24 292.27Q533.14 290.29 533.14 287.44Q533.14 284.55 532.24 282.57Q531.35 280.59 529.77 279.57Q528.19 278.55 526.15 278.55Q524.09 278.55 522.51 279.58Q520.92 280.61 520.02 282.59Q519.11 284.57 519.11 287.44Q519.11 290.29 520.02 292.27Q520.92 294.24 522.51 295.27Q524.09 296.30 526.15 296.30ZM547.22 300.0V274.85H552.32L561.01 288.71Q561.55 289.57 562.16 290.65Q562.77 291.74 563.42 293.08Q564.08 294.43 564.72 296.06H564.22Q564.10 294.65 564.01 293.15Q563.91 291.66 563.87 290.32Q563.83 288.98 563.83 288.05V274.85H568.40V300.0H563.29L555.44 287.52Q554.70 286.33 554.04 285.16Q553.38 284.00 552.62 282.53Q551.86 281.06 550.78 278.99H551.43Q551.53 280.82 551.61 282.47Q551.70 284.12 551.76 285.41Q551.81 286.71 551.81 287.51V300.0ZM578.74 300.0V274.85H595.08V278.65H583.25V285.43H594.20V289.18H583.25V296.20H595.15V300.0ZM613.77 300.38Q610.85 300.38 608.70 299.47Q606.55 298.56 605.34 296.82Q604.12 295.08 604.02 292.60H608.46Q608.58 293.92 609.28 294.80Q609.99 295.67 611.16 296.11Q612.32 296.54 613.74 296.54Q615.22 296.54 616.36 296.08Q617.50 295.62 618.14 294.81Q618.78 293.99 618.78 292.91Q618.78 291.93 618.22 291.29Q617.65 290.65 616.63 290.20Q615.61 289.75 614.25 289.41L611.39 288.67Q608.24 287.86 606.47 286.22Q604.71 284.59 604.71 281.92Q604.71 279.69 605.91 278.02Q607.11 276.35 609.18 275.43Q611.26 274.51 613.89 274.51Q616.57 274.51 618.60 275.44Q620.62 276.37 621.76 278.01Q622.90 279.64 622.95 281.74H618.58Q618.41 280.12 617.14 279.23Q615.87 278.34 613.82 278.34Q612.41 278.34 611.38 278.77Q610.36 279.20 609.82 279.95Q609.27 280.69 609.27 281.65Q609.27 282.70 609.92 283.37Q610.57 284.05 611.55 284.45Q612.54 284.86 613.55 285.11L615.90 285.72Q617.30 286.06 618.62 286.61Q619.93 287.17 620.99 288.02Q622.04 288.87 622.67 290.09Q623.29 291.30 623.29 292.94Q623.29 295.15 622.16 296.83Q621.03 298.51 618.90 299.45Q616.78 300.38 613.77 300.38ZM646.69 300.0V274.85H663.02V278.65H651.19V285.43H662.15V289.18H651.19V296.20H663.09V300.0ZM672.89 300.0V274.85H677.40V296.20H688.50V300.0ZM697.71 300.0V274.85H714.05V278.65H702.22V285.43H713.17V289.18H702.22V296.20H714.12V300.0ZM704.26 272.44 706.61 267.27H710.86L707.45 272.44ZM734.63 300.33Q731.32 300.33 728.73 298.80Q726.13 297.26 724.62 294.38Q723.12 291.49 723.12 287.44Q723.12 283.37 724.63 280.48Q726.14 277.58 728.75 276.05Q731.36 274.51 734.63 274.51Q736.69 274.51 738.49 275.10Q740.29 275.68 741.69 276.80Q743.10 277.92 744.01 279.54Q744.93 281.16 745.23 283.22H740.69Q740.47 282.09 739.94 281.23Q739.41 280.37 738.61 279.77Q737.82 279.17 736.83 278.86Q735.83 278.55 734.70 278.55Q732.64 278.55 731.05 279.58Q729.45 280.62 728.55 282.61Q727.65 284.59 727.65 287.44Q727.65 290.33 728.56 292.30Q729.47 294.27 731.06 295.29Q732.66 296.30 734.68 296.30Q735.81 296.30 736.81 295.99Q737.80 295.67 738.61 295.08Q739.41 294.48 739.95 293.61Q740.49 292.74 740.69 291.62H745.25Q744.99 293.43 744.14 295.01Q743.29 296.59 741.91 297.78Q740.52 298.98 738.69 299.66Q736.86 300.33 734.63 300.33ZM753.53 278.65V274.85H773.54V278.65H765.80V300.0H761.29V278.65ZM782.75 300.0V274.85H792.15Q795.04 274.85 797.01 275.86Q798.99 276.88 800.00 278.69Q801.01 280.50 801.01 282.90Q801.01 285.30 799.99 287.07Q798.97 288.84 796.98 289.80Q794.99 290.76 792.08 290.76H785.37V287.03H791.49Q793.20 287.03 794.28 286.55Q795.36 286.07 795.88 285.14Q796.40 284.22 796.40 282.90Q796.40 281.55 795.88 280.60Q795.36 279.64 794.27 279.14Q793.18 278.63 791.46 278.63H787.26V300.0ZM796.89 300.0 790.79 288.59H795.71L801.94 300.0ZM815.08 274.85V300.0H810.58V274.85ZM836.14 300.33Q832.83 300.33 830.23 298.80Q827.63 297.26 826.13 294.38Q824.63 291.49 824.63 287.44Q824.63 283.37 826.14 280.48Q827.65 277.58 830.26 276.05Q832.87 274.51 836.14 274.51Q838.20 274.51 839.99 275.10Q841.79 275.68 843.20 276.80Q844.61 277.92 845.52 279.54Q846.43 281.16 846.74 283.22H842.20Q841.98 282.09 841.45 281.23Q840.91 280.37 840.12 279.77Q839.33 279.17 838.33 278.86Q837.34 278.55 836.21 278.55Q834.15 278.55 832.55 279.58Q830.96 280.62 830.06 282.61Q829.15 284.59 829.15 287.44Q829.15 290.33 830.06 292.30Q830.98 294.27 832.57 295.29Q834.16 296.30 836.19 296.30Q837.32 296.30 838.32 295.99Q839.31 295.67 840.11 295.08Q840.91 294.48 841.45 293.61Q841.99 292.74 842.20 291.62H846.75Q846.50 293.43 845.65 295.01Q844.80 296.59 843.41 297.78Q842.03 298.98 840.20 299.66Q838.37 300.33 836.14 300.33ZM854.48 300.0 863.25 274.85H868.97L877.95 300.0H873.01L868.54 286.93Q867.88 284.91 867.17 282.35Q866.46 279.80 865.60 276.54H866.54Q865.70 279.83 865.02 282.40Q864.33 284.98 863.73 286.93L859.41 300.0ZM859.59 293.77V290.14H872.84V293.77ZM895.41 300.38Q892.49 300.38 890.34 299.47Q888.19 298.56 886.98 296.82Q885.76 295.08 885.66 292.60H890.10Q890.22 293.92 890.93 294.80Q891.63 295.67 892.80 296.11Q893.96 296.54 895.38 296.54Q896.87 296.54 898.00 296.08Q899.14 295.62 899.78 294.81Q900.43 293.99 900.43 292.91Q900.43 291.93 899.86 291.29Q899.30 290.65 898.27 290.20Q897.25 289.75 895.89 289.41L893.03 288.67Q889.88 287.86 888.12 286.22Q886.35 284.59 886.35 281.92Q886.35 279.69 887.55 278.02Q888.75 276.35 890.82 275.43Q892.90 274.51 895.53 274.51Q898.22 274.51 900.24 275.44Q902.27 276.37 903.40 278.01Q904.54 279.64 904.59 281.74H900.22Q900.05 280.12 898.78 279.23Q897.51 278.34 895.46 278.34Q894.05 278.34 893.03 278.77Q892.01 279.20 891.46 279.95Q890.91 280.69 890.91 281.65Q890.91 282.70 891.56 283.37Q892.21 284.05 893.20 284.45Q894.18 284.86 895.19 285.11L897.54 285.72Q898.94 286.06 900.26 286.61Q901.57 287.17 902.63 288.02Q903.68 288.87 904.31 290.09Q904.93 291.30 904.93 292.94Q904.93 295.15 903.80 296.83Q902.67 298.51 900.54 299.45Q898.42 300.38 895.41 300.38Z" fill="#FFFFFF"/></svg>
+        <p>Servicios y Soluciones Eléctricas. Electricista en Barrancabermeja y El Centro: instalaciones, mantenimiento y solución de fallas bajo RETIE.</p>
+      </div>
+      <div>
+        <h4>Navegación</h4>
+        <ul><li><a href="#servicios">Servicios</a></li><li><a href="#soluciones">Soluciones</a></li><li><a href="#precios">Precios</a></li><li><a href="#seguridad">Seguridad en casa</a></li><li><a href="#proyectos">Proyectos</a></li></ul>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <ul><li><a class="wa-link" href="https://wa.me/573000000000" target="_blank" rel="noopener" data-msg="Hola CENIEL, quiero hacer una consulta.">WhatsApp +57 300 000 0000</a></li><li><a href="#contacto">El Centro, Barrancabermeja</a></li><li><a href="#normatividad">RETIE · NTC 2050</a></li></ul>
+      </div>
+    </div>
+    <div class="ftr-bottom">
+      <span>© <span id="yr">2026</span> CENIEL. Todos los derechos reservados.</span>
+      <span>Prototipo por <b>Rango Creative Studio</b></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float wa-link" href="https://wa.me/573000000000" target="_blank" rel="noopener" data-msg="Hola CENIEL, quiero cotizar un trabajo eléctrico." aria-label="Escribir a CENIEL por WhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg></a>
+
+<script>
+(function(){
+  // Número de WhatsApp: cambia aquí el número real (código de país + número, sin espacios ni +)
+  var WHATSAPP = "573000000000";
+
+  function waUrl(msg){ return "https://wa.me/" + WHATSAPP + (msg ? "?text=" + encodeURIComponent(msg) : ""); }
+
+  // Enlaces de WhatsApp
+  var links = document.querySelectorAll(".wa-link");
+  for (var i = 0; i < links.length; i++){ links[i].href = waUrl(links[i].getAttribute("data-msg")); }
+  var pretty = "+" + WHATSAPP.slice(0,2) + " " + WHATSAPP.slice(2,5) + " " + WHATSAPP.slice(5,8) + " " + WHATSAPP.slice(8);
+  var num = document.getElementById("waNum"); if (num) num.textContent = pretty;
+  var yr = document.getElementById("yr"); if (yr) yr.textContent = new Date().getFullYear();
+
+  // Header al hacer scroll
+  var hdr = document.getElementById("hdr");
+  function onScroll(){ hdr.classList.toggle("scrolled", window.scrollY > 40); }
+  onScroll(); window.addEventListener("scroll", onScroll, {passive:true});
+
+  // Menú móvil
+  var btn = document.getElementById("menuBtn"), nav = document.getElementById("nav");
+  function setMenu(open){
+    nav.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    btn.querySelector("use").setAttribute("href", open ? "#i-close" : "#i-menu");
+  }
+  btn.addEventListener("click", function(){ setMenu(!nav.classList.contains("open")); });
+  nav.addEventListener("click", function(e){ if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && nav.classList.contains("open")){ setMenu(false); btn.focus(); } });
+
+  // Revelado al hacer scroll + conteo de precios
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var rv = document.querySelectorAll(".rv");
+  function fmt(n){ return "$" + n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+  function count(el){
+    var target = parseInt(el.getAttribute("data-count"), 10), t0 = null, dur = 700;
+    function step(t){ if (!t0) t0 = t; var p = Math.min((t - t0) / dur, 1); var e = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmt(Math.round(target * e / 1000) * 1000); if (p < 1) requestAnimationFrame(step); else el.textContent = fmt(target); }
+    requestAnimationFrame(step);
+  }
+  if (!("IntersectionObserver" in window) || reduce){
+    for (var j = 0; j < rv.length; j++) rv[j].classList.add("in");
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        en.target.classList.add("in");
+        var c = en.target.querySelectorAll("[data-count]");
+        for (var k = 0; k < c.length; k++) count(c[k]);
+        io.unobserve(en.target);
+      });
+    }, {rootMargin:"0px 0px -8% 0px", threshold:0.08});
+    for (var j2 = 0; j2 < rv.length; j2++) io.observe(rv[j2]);
+    // Red de seguridad: nada queda oculto
+    setTimeout(function(){ for (var m = 0; m < rv.length; m++) rv[m].classList.add("in"); }, 4000);
+  }
+
+  // Formulario -> WhatsApp
+  var form = document.getElementById("form"), err = document.getElementById("f-err");
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var n = form.nombre.value.trim(), b = form.barrio.value.trim(), s = form.servicio.value, m = form.mensaje.value.trim();
+    if (!n || !b){
+      err.textContent = "Escribe tu nombre y tu barrio para continuar.";
+      (n ? form.barrio : form.nombre).focus();
+      return;
+    }
+    err.textContent = "";
+    var msg = "Hola CENIEL, soy " + n + " (barrio/sector: " + b + ").\nServicio: " + s + "." + (m ? "\nDetalle: " + m : "");
+    (function(u){var a=document.createElement("a");a.href=u;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();})(waUrl(msg));
+  });
+})();
+</script>
+<style id="mx-css">
+#mx-nav{display:none}
+@media(max-width:700px){
+.svc-grid,.price-grid,.tips,.proj-grid,.fails{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;scroll-snap-type:x mandatory;gap:14px!important;grid-template-columns:none!important;margin-inline:-16px;padding:4px 16px 10px!important;scroll-padding-inline:16px;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.svc-grid::-webkit-scrollbar,.price-grid::-webkit-scrollbar,.tips::-webkit-scrollbar,.proj-grid::-webkit-scrollbar,.fails::-webkit-scrollbar{display:none}
+.svc-grid>*,.price-grid>*,.tips>*,.proj-grid>*,.fails>*{flex:0 0 84%!important;max-width:84%!important;scroll-snap-align:start;grid-column:auto!important;grid-row:auto!important;margin:0!important}
+.mx-ctl{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 4px;padding-right:64px}
+.mx-dots{display:flex;gap:6px;flex-wrap:wrap}.mx-dots i{width:8px;height:8px;border-radius:8px;background:currentColor;opacity:.25;transition:width .25s,opacity .25s}.mx-dots i.on{width:22px;opacity:1;background:#FFD21F}
+.mx-hint{font:600 13px Inter,system-ui,sans-serif;opacity:.75;display:flex;align-items:center;gap:6px}
+.mx-btns{display:flex;gap:8px}.mx-btns button{width:44px;height:44px;border-radius:50%;border:1.5px solid currentColor;background:transparent;color:inherit;font:700 18px/1 Inter,sans-serif;display:grid;place-items:center;opacity:.85}
+.mx-btns button:disabled{opacity:.25}
+#mx-nav{display:block;position:fixed;left:0;right:0;z-index:60;background:rgba(11,21,51,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transform:translateY(-8px);opacity:0;visibility:hidden;transition:transform .3s ease,opacity .3s,visibility .3s;border-bottom:1px solid rgba(255,255,255,.08)}
+#mx-nav.show{transform:none;opacity:1;visibility:visible}
+#mx-nav .row{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;scrollbar-width:none}#mx-nav .row::-webkit-scrollbar{display:none}
+#mx-nav a{flex:none;color:#fff;text-decoration:none;font:600 14px Inter,system-ui,sans-serif;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.08);min-height:36px;display:flex;align-items:center}
+#mx-nav a.on{background:#FFD21F;color:#0B1533}
+#mx-nav .pg{height:2px;background:#FFD21F;transform-origin:left;transform:scaleX(0)}
+}
+@media(prefers-reduced-motion:reduce){#mx-nav{transition:none}}
+</style>
+<script>(function(){var mq=matchMedia('(max-width:700px)');if(!mq.matches)return;var d=document;
+var CAR=[".svc-grid", ".price-grid", ".tips", ".proj-grid", ".fails"],SEC=[["servicios", "Servicios"], ["soluciones", "Fallas"], ["precios", "Precios"], ["seguridad", "Seguridad"], ["proyectos", "Proyectos"], ["aliados", "Aliados"], ["contacto", "Contacto"]];
+CAR.forEach(function(s){d.querySelectorAll(s).forEach(function(c){var n=c.children.length;if(n<2)return;
+var ctl=d.createElement('div');ctl.className='mx-ctl';var dots='';for(var i=0;i<n;i++)dots+='<i></i>';
+ctl.innerHTML='<div><div class="mx-hint">Desliza para ver más · <b class="mx-c">1</b>/'+n+'</div><div class="mx-dots">'+dots+'</div></div><div class="mx-btns"><button type="button" aria-label="Anterior">‹</button><button type="button" aria-label="Siguiente">›</button></div>';
+c.parentNode.insertBefore(ctl,c.nextSibling);var ds=ctl.querySelectorAll('.mx-dots i'),cnt=ctl.querySelector('.mx-c'),b=ctl.querySelectorAll('button');
+function idx(){n=c.children.length;if(!n)return 0;var w=c.children[0].getBoundingClientRect().width+14;return Math.min(n-1,Math.round(c.scrollLeft/w))}
+function upd(){var k=idx();if(ds.length!==n){var q='';for(var i=0;i<n;i++)q+='<i></i>';ctl.querySelector('.mx-dots').innerHTML=q;ds=ctl.querySelectorAll('.mx-dots i');ctl.querySelector('.mx-hint').innerHTML='Desliza para ver más · <b class="mx-c">1</b>/'+n;cnt=ctl.querySelector('.mx-c')}ds.forEach(function(x,j){x.classList.toggle('on',j===k)});cnt.textContent=k+1;b[0].disabled=k===0;b[1].disabled=c.scrollLeft+c.clientWidth>=c.scrollWidth-4}
+function go(k){var t=c.children[Math.max(0,Math.min(n-1,k))];c.scrollTo({left:t.offsetLeft-c.children[0].offsetLeft,behavior:'smooth'})}
+b[0].onclick=function(){go(idx()-1)};b[1].onclick=function(){go(idx()+1)};c.addEventListener('scroll',function(){requestAnimationFrame(upd)},{passive:true});new MutationObserver(function(){c.scrollLeft=0;upd()}).observe(c,{childList:true});upd();
+[].forEach.call(c.querySelectorAll('.rv,.reveal,[data-reveal]'),function(e){e.classList.add('in','is-in','visible','shown')});});});
+var nav=d.createElement('nav');nav.id='mx-nav';nav.setAttribute('aria-label','Secciones');var h='';SEC.forEach(function(s){if(d.getElementById(s[0]))h+='<a href="#'+s[0]+'" data-s="'+s[0]+'">'+s[1]+'</a>'});
+nav.innerHTML='<div class="row">'+h+'</div><div class="pg"></div>';d.body.appendChild(nav);var hd=[].filter.call(d.querySelectorAll('header,.header,.site-header,.nav,.topbar,body>div'),function(e){var p=getComputedStyle(e).position;return (p==='fixed'||p==='sticky')&&e.getBoundingClientRect().top<=1&&e.offsetHeight<140&&e.id!=='mx-nav'&&e.id!=='cl-loader'})[0];
+function top(){nav.style.top=(hd?Math.max(0,hd.getBoundingClientRect().bottom):0)+'px'}
+var links=nav.querySelectorAll('a'),pg=nav.querySelector('.pg'),row=nav.querySelector('.row'),last='';
+function spy(){top();var y=scrollY,first=d.getElementById(SEC[0][0]);nav.classList.toggle('show',first&&first.getBoundingClientRect().top<200);
+var cur='';SEC.forEach(function(s){var e=d.getElementById(s[0]);if(e&&e.getBoundingClientRect().top<innerHeight*.4)cur=s[0]});
+if(cur!==last){last=cur;links.forEach(function(a){var on=a.dataset.s===cur;a.classList.toggle('on',on);if(on)row.scrollTo({left:a.offsetLeft-row.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})})}
+var H=d.documentElement.scrollHeight-innerHeight;pg.style.transform='scaleX('+(H>0?y/H:0)+')'}
+addEventListener('scroll',function(){requestAnimationFrame(spy)},{passive:true});addEventListener('resize',spy);spy();})();</script>
+</body>
+</html>

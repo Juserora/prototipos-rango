@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mueblería Álamos · Salas de lujo a la medida</title>
+<meta name="claude:search" content="Prototipo de landing para Mueblería Álamos, fabricante de salas, sofá camas, comedores y alcobas. Muestra un video del catálogo, los 10 productos con precio de referencia y un botón para cotizar cada uno por WhatsApp. Estilo editorial en navy y papel cálido.">
+<meta name="description" content="Mueblería Álamos, Grupo A&amp;F. Fabricamos salas, sofá camas, alcobas y comedores a la medida de tu espacio. Cotiza por WhatsApp.">
+<meta name="theme-color" content="#0B1530">
+<meta property="og:title" content="Mueblería Álamos · Salas de lujo a la medida">
+<meta property="og:description" content="Expertos en salas de lujo, diseños personalizados para cada cliente.">
+<meta property="og:image" content="https://juserora.github.io/prototipos-rango/alamos/assets/og-alamos.jpg">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --papel:#F4F1EA; --papel2:#EAE4D8; --navy:#14213D; --navy2:#0B1530;
+  --texto:#1E2430; --gris:#6B6F78; --linea:#D6D0C3; --oro:#B8913F;
+  --serif:"Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans:"Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --pad:clamp(20px, 5vw, 72px); --max:1320px; --hh:72px;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:var(--hh)}
+body{margin:0;background:var(--papel);color:var(--texto);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--oro);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.03em;line-height:1.04;margin:0;text-wrap:balance}
+h2{font-size:clamp(42px,5.4vw,76px)}
+h1 em,h2 em,h3 em{font-style:normal;font-weight:300}
+.tag{font:600 13px/1.3 var(--sans);color:var(--gris);margin:0 0 18px}
+.tag b{color:var(--texto);font-weight:600}
+.lead{font-size:clamp(16px,1.25vw,18px);color:#3B404B;max-width:46ch}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 14px;z-index:100}
+.skip:focus{left:8px}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:3px;border:1px solid transparent;font:600 15px/1 var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-claro{background:var(--papel);color:var(--navy)}
+.btn-claro:hover{background:#fff}
+.btn-linea{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-linea:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy2)}
+.btn-wa{background:var(--navy);color:#fff}
+.btn-wa:hover{background:var(--navy2)}
+.link{position:relative;text-decoration:none;font-weight:600;font-size:15px;display:inline-block;padding:12px 0}
+.link::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:var(--oro);transform:scaleX(.25);transform-origin:left;transition:transform .3s var(--ease)}
+.link:hover::after{transform:scaleX(1)}
+
+/* header */
+.hdr{position:fixed;inset:0 0 auto 0;z-index:50;height:var(--hh);transition:background .3s var(--ease),box-shadow .3s var(--ease)}
+.hdr .wrap{height:100%;display:flex;align-items:center;gap:32px;max-width:none}
+.logo{display:block;height:52px;flex:none;position:relative}
+.logo img{height:52px;width:auto;transition:opacity .3s}
+.logo .l-osc{position:absolute;left:0;top:0;opacity:0}
+.nav{display:flex;gap:30px;margin-left:auto}
+.nav a{color:#fff;font:500 15px/1 var(--sans);text-decoration:none;position:relative;padding:10px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:3px;height:1px;background:var(--oro);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.nav a:hover::after{transform:scaleX(1)}
+.hdr .cta{min-height:44px;padding:0 20px;font-size:14px;background:var(--papel);color:var(--navy)}
+.menu-btn{display:none;width:44px;height:44px;border:0;background:none;color:#fff;cursor:pointer;padding:0}
+.menu-btn span{display:block;width:22px;height:1.5px;background:currentColor;margin:5px auto;transition:transform .3s var(--ease)}
+.hdr.solido{background:rgba(244,241,234,.97);box-shadow:0 1px 0 var(--linea)}
+.hdr.solido .l-cla{opacity:0}.hdr.solido .l-osc{opacity:1}
+.hdr.solido .nav a,.hdr.solido .menu-btn{color:var(--navy)}
+.hdr.solido .cta{background:var(--navy);color:#fff}
+
+/* hero */
+.hero{position:relative;height:100vh;height:100svh;min-height:580px;color:#fff;overflow:hidden;background:var(--navy2)}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .poster{transition:opacity .6s}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,21,48,.55) 0%,rgba(11,21,48,.22) 32%,rgba(11,21,48,.8) 100%)}
+.hero-in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(40px,8vh,96px)}
+.hero .tag{color:rgba(255,255,255,.8)}
+.hero h1{font-size:clamp(48px,7.4vw,118px);max-width:13ch}
+.hero-pie{display:flex;align-items:flex-end;justify-content:space-between;gap:24px 32px;margin-top:32px;flex-wrap:wrap}
+.hero-pie p{margin:0;max-width:40ch;color:rgba(255,255,255,.86);font-size:16px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+
+/* secciones */
+.sec{padding:clamp(72px,10vw,140px) 0}
+.cab{display:grid;grid-template-columns:1fr auto;align-items:end;gap:20px 48px;margin-bottom:clamp(36px,5vw,64px)}
+.cab .lead{margin:18px 0 0}
+.nota{font-size:13px;color:var(--gris);margin:0;max-width:30ch;text-align:right}
+
+/* catálogo */
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:64px 28px}
+.prod{grid-column:span 4;display:flex;flex-direction:column;min-width:0}
+.prod.w7{grid-column:span 7}.prod.w5{grid-column:span 5}
+.foto{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:var(--papel2)}
+.prod.w7 .foto,.prod.w5 .foto{aspect-ratio:5/4}
+.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s var(--ease),transform .9s var(--ease)}
+.foto .f2{opacity:0}
+.num{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--linea);padding-top:14px;margin-top:18px;font:600 13px/1 var(--sans);color:var(--gris)}
+.num b{color:var(--texto);font-weight:600}
+.prod h3{font-size:clamp(30px,2.4vw,38px);margin:12px 0 8px}
+.prod p{margin:0;color:#4A4F5A;font-size:15px;max-width:42ch}
+.prod-pie{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-top:auto;padding-top:20px}
+.precio{font:500 13px/1.2 var(--sans);color:var(--gris);margin:0}
+.precio b{display:block;font:500 28px/1.1 var(--serif);letter-spacing:-.02em;color:var(--texto);margin-top:4px}
+.prod .btn{min-height:44px;padding:0 16px;font-size:14px}
+@media (hover:hover){
+  .prod:hover .foto .f2{opacity:1}
+  .prod:hover .foto img{transform:scale(1.025)}
+}
+.carr-ctl{display:none}
+
+/* a la medida */
+.medida{background:var(--papel2)}
+.medida-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:center}
+.medida-foto{position:relative;aspect-ratio:4/5;overflow:hidden;margin:0}
+.medida-foto img{width:100%;height:100%;object-fit:cover}
+.medida-foto figcaption{position:absolute;left:0;bottom:0;background:var(--papel);padding:12px 16px;font:600 13px/1.3 var(--sans);color:var(--texto)}
+.pasos{list-style:none;margin:40px 0 36px;padding:0;counter-reset:p}
+.pasos li{display:grid;grid-template-columns:64px 1fr;gap:6px 16px;padding:24px 0;border-top:1px solid var(--linea)}
+.pasos li:last-child{border-bottom:1px solid var(--linea)}
+.pasos li::before{counter-increment:p;content:"0" counter(p);font:300 34px/1 var(--serif);color:var(--oro);grid-row:span 2}
+.pasos h3{font-size:30px}
+.pasos p{margin:0;color:#4A4F5A;font-size:15px}
+
+/* galería */
+.gal{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(120px,11vw,170px);gap:16px}
+.gal figure{margin:0;overflow:hidden;position:relative;background:var(--papel2)}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+@media (hover:hover){.gal figure:hover img{transform:scale(1.03)}}
+.gal figcaption{position:absolute;left:12px;bottom:12px;background:rgba(244,241,234,.95);padding:7px 10px;font:600 13px/1.2 var(--sans);color:var(--texto)}
+.g1{grid-column:1/8;grid-row:span 4}.g2{grid-column:8/13;grid-row:span 2}.g3{grid-column:8/13;grid-row:span 2}
+.g4{grid-column:1/5;grid-row:span 3}.g5{grid-column:5/9;grid-row:span 3}.g6{grid-column:9/13;grid-row:span 3}
+
+/* contacto */
+.contacto{background:var(--navy2);color:#E9E6DF}
+.contacto h2{color:#fff;max-width:12ch}
+.contacto .tag{color:rgba(255,255,255,.6)}
+.cto-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(40px,6vw,96px);align-items:end}
+.cto-grid .lead{color:rgba(255,255,255,.76);margin:22px 0 32px}
+.datos{display:grid;grid-template-columns:1fr 1fr;gap:0 32px;margin:0}
+.datos div{padding:18px 0;border-top:1px solid rgba(255,255,255,.14);min-width:0}
+.datos dt{font:600 13px/1.3 var(--sans);color:rgba(255,255,255,.55);margin-bottom:6px}
+.datos dd{margin:0;font-size:15px;color:#fff;overflow-wrap:anywhere}
+.datos .full{grid-column:1/-1}
+.datos a{text-decoration:none;display:inline-block;padding:3px 0}
+.datos a:hover{color:#E6C77A}
+footer{background:var(--navy2);color:rgba(255,255,255,.58);font-size:13px;border-top:1px solid rgba(255,255,255,.1)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px 24px;flex-wrap:wrap;padding-top:28px;padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+footer img{height:44px;width:auto}
+footer p{margin:0}
+
+/* whatsapp flotante */
+.wa-fab{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:calc(20px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:10px;height:52px;padding:0 18px 0 16px;border-radius:3px;background:var(--navy);color:#fff;text-decoration:none;font:600 14px/1 var(--sans);box-shadow:0 6px 18px rgba(11,21,48,.2);transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s}
+.wa-fab svg{width:20px;height:20px}
+.wa-fab:hover{background:var(--navy2)}
+.wa-fab.oculto{opacity:0;transform:translateY(12px);pointer-events:none;visibility:hidden}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+/* tablet */
+@media (max-width:1024px){
+  .nav{gap:22px}
+  .prod,.prod.w7,.prod.w5{grid-column:span 6}
+  .prod .foto,.prod.w7 .foto,.prod.w5 .foto{aspect-ratio:4/5}
+}
+/* móvil */
+@media (max-width:820px){
+  :root{--hh:64px}
+  .logo,.logo img{height:44px}
+  .nav{position:fixed;top:var(--hh);left:0;right:0;height:calc(100dvh - var(--hh));background:var(--papel);flex-direction:column;gap:0;padding:8px var(--pad) calc(24px + env(safe-area-inset-bottom));transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .25s var(--ease),transform .25s var(--ease),visibility .25s;overflow-y:auto;overscroll-behavior:contain}
+  .nav a{color:var(--navy)!important;font:500 36px/1.1 var(--serif);letter-spacing:-.03em;padding:18px 0;border-bottom:1px solid var(--linea)}
+  .nav a::after{display:none}
+  .menu-btn{display:block}
+  .hdr .wrap{gap:10px}
+  .hdr .cta{margin-left:auto}
+  .hdr.abierto{background:var(--papel)}
+  .hdr.abierto .nav{opacity:1;transform:none;visibility:visible}
+  .hdr.abierto .l-cla{opacity:0}.hdr.abierto .l-osc{opacity:1}
+  .hdr.abierto .menu-btn{color:var(--navy)}
+  .hdr.abierto .cta{background:var(--navy);color:#fff}
+  .hdr.abierto .menu-btn span:first-child{transform:translateY(3.25px) rotate(45deg)}
+  .hdr.abierto .menu-btn span:last-child{transform:translateY(-3.25px) rotate(-45deg)}
+  .cab{grid-template-columns:1fr}
+  .nota{text-align:left}
+  .medida-grid,.cto-grid{grid-template-columns:1fr}
+  .medida-foto{aspect-ratio:4/3}
+  .gal{grid-auto-rows:104px;gap:10px}
+  .g1{grid-column:1/13;grid-row:span 3}.g2,.g3{grid-column:span 6;grid-row:span 2}
+  .g4{grid-column:1/13;grid-row:span 3}.g5,.g6{grid-column:span 6;grid-row:span 2}
+  .gal figcaption{left:8px;bottom:8px}
+
+  /* carrusel del catálogo */
+  .grid{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 calc(var(--pad) * -1);padding:0 var(--pad) 6px;scroll-padding:0 var(--pad);overscroll-behavior-x:contain}
+  .grid::-webkit-scrollbar{display:none}
+  .prod,.prod.w7,.prod.w5{flex:0 0 84%;scroll-snap-align:start}
+  .js .grid .rv{opacity:1;transform:none}
+  .carr-ctl{display:flex;align-items:center;justify-content:space-between;margin-top:24px;padding-top:18px;border-top:1px solid var(--linea)}
+  .contador{font:600 15px/1 var(--sans);color:var(--texto);margin:0}
+  .contador span{color:var(--gris)}
+  .flechas{display:flex;gap:8px}
+  .flechas button{width:48px;height:48px;border:1px solid var(--linea);background:transparent;border-radius:3px;color:var(--navy);cursor:pointer;display:grid;place-items:center;transition:opacity .2s}
+  .flechas button:disabled{opacity:.35;cursor:default}
+  .flechas svg{width:18px;height:18px}
+}
+@media (hover:none){ .prod:active .foto .f2{opacity:1} }
+@media (max-width:560px){
+  .hdr .cta{padding:0 16px}
+  .hero h1{font-size:clamp(44px,12.2vw,60px)}
+  .hero-btns{width:100%}
+  .hero-btns .btn{flex:1 1 0;padding:0 10px;font-size:14px}
+  .datos{grid-template-columns:1fr}
+  .wa-fab{padding:0;width:52px;justify-content:center}
+  .wa-fab .t{display:none}
+  .pasos li{grid-template-columns:48px 1fr}
+  .pasos h3{font-size:28px}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+}
+
+/* R4 móvil: galería deslizable y contacto compacto */
+@media (max-width:820px){
+  .gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 calc(var(--pad) * -1);padding:0 var(--pad) 4px;scroll-padding:0 var(--pad);overscroll-behavior-x:contain}
+  .gal::-webkit-scrollbar{display:none}
+  .gal figure{flex:0 0 78%;aspect-ratio:4/5;scroll-snap-align:start}
+  .gal-hint{display:block;margin-top:14px;font:600 13px/1.3 var(--sans);color:var(--gris)}
+}
+@media (max-width:560px){
+  h2{font-size:clamp(38px,10.6vw,46px)}
+  .sec{padding-top:72px;padding-bottom:72px}
+  .datos{grid-template-columns:1fr 1fr;gap:0 18px}
+  .datos div{padding:14px 0}
+  .datos dd{font-size:14px}
+  .datos div:first-child{grid-column:1/-1}
+  .datos div:first-child br{display:none}
+  .datos div:first-child a{margin-right:18px}
+  footer .wrap{gap:10px}
+}
+.gal-hint{display:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+<!-- seo-final -->
+<link rel="canonical" href="https://juserora.github.io/prototipos-rango/alamos/1-landing.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://juserora.github.io/prototipos-rango/alamos/1-landing.html">
+<meta property="og:locale" content="es_CO">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FurnitureStore", "name": "Mueblería Álamos", "url": "https://juserora.github.io/prototipos-rango/alamos/", "image": "https://juserora.github.io/prototipos-rango/alamos/assets/og-alamos.jpg", "parentOrganization": {"@type": "Organization", "name": "Grupo A&F"}, "address": {"@type": "PostalAddress", "addressCountry": "CO"}}</script>
+</head>
+<body>
+<a class="skip" href="#catalogo">Saltar al catálogo</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Mueblería Álamos, inicio">
+      <img class="l-cla" src="assets/logo-alamos-claro.png" alt="Mueblería Álamos, Grupo A&amp;F" width="74" height="52">
+      <img class="l-osc" src="assets/logo-alamos.png" alt="" width="74" height="52" aria-hidden="true">
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#medida">A la medida</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn cta js-wa" data-msg="Hola, Mueblería Álamos. Quiero cotizar un mueble." href="#" target="_blank" rel="noopener">Cotizar</a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio" aria-label="Presentación">
+  <img class="poster" id="poster" src="assets/video/alamos-hero-poster.jpg" alt="">
+  <video id="heroVideo" muted loop playsinline preload="metadata" aria-hidden="true"></video>
+  <div class="wrap hero-in">
+    <p class="tag">Mueblería Álamos · Grupo A&amp;F</p>
+    <h1>Expertos en salas de lujo, <em>diseñadas para cada cliente.</em></h1>
+    <div class="hero-pie">
+      <p>Te fabricamos la sala a la medida de tu espacio. Tú escoges la forma, la tela y el color; nosotros la hacemos.</p>
+      <div class="hero-btns">
+        <a class="btn btn-claro" href="#catalogo">Ver catálogo</a>
+        <a class="btn btn-linea js-wa" data-msg="Hola, Mueblería Álamos. Quiero cotizar una sala a la medida." href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="catalogo" aria-labelledby="cat-t">
+  <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <p class="tag">Catálogo · <b>10 referencias</b></p>
+        <h2 id="cat-t">Lo que sale <em>del taller</em></h2>
+        <p class="lead">Salas, sofá camas, alcobas y comedores. Cada pieza se ajusta en medidas, tela y color.</p>
+      </div>
+      <p class="nota">Precios de referencia. Confirma tu cotización por WhatsApp.</p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="carr-ctl">
+      <p class="contador" id="contador" aria-live="polite">01 <span>/ 10</span></p>
+      <div class="flechas">
+        <button type="button" id="prev" aria-label="Producto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="next" aria-label="Producto siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec medida" id="medida" aria-labelledby="med-t">
+  <div class="wrap medida-grid">
+    <figure class="medida-foto rv">
+      <img src="assets/img/sofa-poltrona-3-puesto-2.jpg" alt="Sofá poltrona de tres puestos con capitoneado clásico" loading="lazy">
+      <figcaption>Sofá poltrona 3 puestos</figcaption>
+    </figure>
+    <div class="rv">
+      <p class="tag">Hecho a la medida</p>
+      <h2 id="med-t">Escoge la tela, <em>nosotros la hacemos.</em></h2>
+      <ol class="pasos">
+        <li><h3>Cuéntanos tu espacio</h3><p>Mándanos por WhatsApp las medidas o una foto del lugar donde va el mueble.</p></li>
+        <li><h3>Diseño, tela y color</h3><p>Te asesoramos con el modelo, el tapizado y el acabado. Recibes la cotización por escrito.</p></li>
+        <li><h3>Fabricación y entrega</h3><p>Lo hacemos en nuestro taller y te confirmamos la fecha de entrega. Con garantía de fábrica.</p></li>
+      </ol>
+      <a class="btn btn-navy js-wa" data-msg="Hola, Mueblería Álamos. Quiero un mueble a la medida. Les comparto las medidas de mi espacio." href="#" target="_blank" rel="noopener">Empezar mi diseño</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="galeria" aria-labelledby="gal-t">
+  <div class="wrap">
+    <div class="cab rv">
+      <div>
+        <p class="tag">Galería</p>
+        <h2 id="gal-t">Piezas <em>terminadas</em></h2>
+      </div>
+      <a class="link" href="https://www.instagram.com/muebles_alamos_a.f/" target="_blank" rel="noopener">Ver más en Instagram</a>
+    </div>
+    <div class="gal rv">
+      <figure class="g1"><img src="assets/img/sofa-katar-3.jpg" alt="Sofá Katar en terciopelo capitoneado" loading="lazy"><figcaption>Sofá Katar</figcaption></figure>
+      <figure class="g2"><img src="assets/img/sofa-media-luna-2.jpg" alt="Sofá media luna de tapizado envolvente" loading="lazy"><figcaption>Sofá media luna</figcaption></figure>
+      <figure class="g3"><img src="assets/img/mesas-de-centro-6.jpg" alt="Mesa de centro redonda con acabado tipo mármol" loading="lazy"><figcaption>Mesa de centro</figcaption></figure>
+      <figure class="g4"><img src="assets/img/linea-de-comedores-flor-morada-2.jpg" alt="Comedor de la línea Flor Morada" loading="lazy"><figcaption>Comedor Flor Morada</figcaption></figure>
+      <figure class="g5"><img src="assets/img/linea-de-comedores-flor-morada-5.jpg" alt="Comedor de madera con sillas tapizadas" loading="lazy"><figcaption>Comedor Flor Morada</figcaption></figure>
+      <figure class="g6"><img src="assets/img/linea-sofa-camas-2.jpg" alt="Sofá cama de la línea en L" loading="lazy"><figcaption>Línea sofá camas</figcaption></figure>
+    </div>
+    <p class="gal-hint" aria-hidden="true">Desliza para ver más →</p>
+  </div>
+</section>
+
+<section class="sec contacto" id="contacto" aria-labelledby="cto-t">
+  <div class="wrap cto-grid">
+    <div class="rv">
+      <p class="tag">Contacto</p>
+      <h2 id="cto-t">Hablemos de <em>tu sala.</em></h2>
+      <p class="lead">Escríbenos por WhatsApp con la referencia que te gustó o una foto de tu espacio. Te respondemos con la cotización.</p>
+      <a class="btn btn-claro js-wa" data-msg="Hola, Mueblería Álamos. Quiero información y una cotización." href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.4z"/></svg>Escribir por WhatsApp</a>
+    </div>
+    <dl class="datos rv">
+      <div><dt>WhatsApp y llamadas</dt><dd><a href="tel:+573105248755">310 524 8755</a><br><a href="tel:+573105248748">310 524 8748</a></dd></div>
+      <div class="full"><dt>Correo</dt><dd><a href="mailto:comercialmueblesalamosa.f@gmail.com">comercialmueblesalamosa.f@gmail.com</a></dd></div>
+      <div><dt>Showroom</dt><dd>Calle 10 # 14-60, local 25<br>Barrio San Bosco</dd></div>
+      <div><dt>Redes</dt><dd><a href="https://www.instagram.com/muebles_alamos_a.f/" target="_blank" rel="noopener">Instagram @muebles_alamos_a.f</a><br>Facebook: Muebles Alamos A. F</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="assets/logo-alamos-claro.png" alt="Mueblería Álamos" width="63" height="44" loading="lazy">
+    <p>© 2026 Mueblería Álamos · Grupo A&amp;F. Precios de referencia; confirma tu cotización por WhatsApp.</p>
+    <p>Prototipo diseñado por Rango Creative Studio</p>
+  </div>
+</footer>
+
+<a class="wa-fab js-wa oculto" id="waFab" data-msg="Hola, Mueblería Álamos. Quiero cotizar un mueble." href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.2.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.8 2.3.9 2.5c.1.2 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.4z"/></svg><span class="t">WhatsApp</span></a>
+
+<script src="assets/productos.js"></script>
+<script>
+(function () {
+  "use strict";
+  var A = window.ALAMOS;
+  document.documentElement.classList.add("js");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  var waSvg = document.querySelector(".wa-fab svg").outerHTML;
+
+  /* ---- catálogo (desde productos.js) ---- */
+  var spans = ["w7", "w5", "", "", "", "w5", "w7", "", "", ""];
+  var cats = {}; A.categorias.forEach(function (c) { cats[c.id] = c.nombre; });
+  var grid = document.getElementById("grid");
+  grid.innerHTML = A.productos.map(function (p, i) {
+    var n = (i < 9 ? "0" : "") + (i + 1);
+    var f2 = p.fotos[1] ? A.foto(p.fotos[1]) : null;
+    var msg = "Hola, Mueblería Álamos. Me interesa cotizar: " + p.nombre + " (ref. " + n + "). ¿Me pueden dar más información?";
+    return '<article class="prod rv ' + (spans[i] || "") + '">' +
+      '<div class="foto"><img src="' + A.foto(p.fotos[0]) + '" alt="' + esc(p.nombre) + '" loading="lazy">' +
+      (f2 ? '<img class="f2" src="' + f2 + '" alt="" aria-hidden="true" loading="lazy">' : '') + '</div>' +
+      '<div class="num"><b>' + n + '</b><span>' + esc(cats[p.categoria] || "") + '</span></div>' +
+      '<h3>' + esc(p.nombre) + '</h3><p>' + esc(p.corto) + '</p>' +
+      '<div class="prod-pie"><p class="precio">desde<b>' + A.formatoCOP(p.precio) + '</b></p>' +
+      '<a class="btn btn-wa" href="' + A.waLink(msg) + '" target="_blank" rel="noopener" aria-label="Cotizar ' + esc(p.nombre) + ' por WhatsApp">' + waSvg + 'Cotizar</a></div>' +
+      '</article>';
+  }).join("");
+  document.querySelectorAll(".js-wa").forEach(function (a) { a.href = A.waLink(a.getAttribute("data-msg")); });
+
+  /* ---- carrusel móvil con contador ---- */
+  var items = grid.children, total = items.length;
+  var cont = document.getElementById("contador");
+  var prev = document.getElementById("prev"), next = document.getElementById("next");
+  function actual() {
+    var g = grid.getBoundingClientRect().left + (parseFloat(getComputedStyle(grid).paddingLeft) || 0);
+    var best = 0, d = 1e9;
+    for (var j = 0; j < total; j++) { var off = Math.abs(items[j].getBoundingClientRect().left - g); if (off < d) { d = off; best = j; } }
+    if (grid.scrollLeft + grid.clientWidth >= grid.scrollWidth - 4) best = total - 1;
+    return best;
+  }
+  var tick = false;
+  function pinta() {
+    tick = false;
+    var i = actual();
+    cont.innerHTML = (i < 9 ? "0" : "") + (i + 1) + " <span>/ " + total + "</span>";
+    prev.disabled = i === 0; next.disabled = i === total - 1;
+  }
+  grid.addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(pinta); } }, { passive: true });
+  function ir(k) {
+    var i = Math.max(0, Math.min(total - 1, actual() + k));
+    grid.scrollTo({ left: items[i].offsetLeft - items[0].offsetLeft, behavior: reduce ? "auto" : "smooth" });
+  }
+  prev.addEventListener("click", function () { ir(-1); });
+  next.addEventListener("click", function () { ir(1); });
+  pinta();
+
+  /* ---- video de marca en el hero ---- */
+  var v = document.getElementById("heroVideo"), poster = document.getElementById("poster");
+  var movil = window.matchMedia("(max-aspect-ratio: 1/1), (max-width: 700px)").matches;
+  var base = "assets/video/alamos-hero" + (movil ? "-movil" : "");
+  poster.src = base + "-poster.jpg";
+  if (!reduce) {
+    v.poster = base + "-poster.jpg";
+    v.src = base + ".mp4";
+    v.autoplay = true;
+    v.addEventListener("playing", function () { poster.style.opacity = "0"; });
+    var pr = v.play(); if (pr && pr.catch) pr.catch(function () {});
+  } else { v.parentNode.removeChild(v); }
+
+  /* ---- header y menú ---- */
+  var hdr = document.getElementById("hdr"), menuBtn = document.getElementById("menuBtn"), nav = document.getElementById("nav");
+  function hdrEstado() { hdr.classList.toggle("solido", window.scrollY > window.innerHeight * 0.6); }
+  function setMenu(ab) {
+    hdr.classList.toggle("abierto", ab);
+    menuBtn.setAttribute("aria-expanded", String(ab));
+    menuBtn.setAttribute("aria-label", ab ? "Cerrar menú" : "Abrir menú");
+    document.documentElement.style.overflow = ab ? "hidden" : "";
+    fabEstado();
+  }
+  menuBtn.addEventListener("click", function () { setMenu(!hdr.classList.contains("abierto")); });
+  nav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+  window.matchMedia("(min-width: 821px)").addEventListener("change", function (m) { if (m.matches) setMenu(false); });
+
+  /* ---- botón flotante: oculto en el hero y cuando taparía otro botón ---- */
+  var fab = document.getElementById("waFab");
+  var evitar = [].slice.call(document.querySelectorAll("main .btn, .flechas button, .datos a, footer"));
+  function fabEstado() {
+    var r = fab.getBoundingClientRect(), m = 12, choca = false;
+    for (var i = 0; i < evitar.length && !choca; i++) {
+      var b = evitar[i].getBoundingClientRect();
+      if (b.width && b.right > r.left - m && b.left < r.right + m && b.bottom > r.top - m && b.top < r.bottom + m) choca = true;
+    }
+    fab.classList.toggle("oculto", window.scrollY < window.innerHeight * 0.7 || choca || hdr.classList.contains("abierto"));
+  }
+  var raf = false;
+  function onScroll() { if (raf) return; raf = true; requestAnimationFrame(function () { raf = false; hdrEstado(); fabEstado(); }); }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll);
+  grid.addEventListener("scroll", onScroll, { passive: true });
+  hdrEstado(); fabEstado();
+
+  /* ---- aparición suave ---- */
+  var rv = [].slice.call(document.querySelectorAll(".rv"));
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.01, rootMargin: "0px 0px -5% 0px" });
+    rv.forEach(function (el) { io.observe(el); });
+  } else { rv.forEach(function (el) { el.classList.add("in"); }); }
+})();
+</script>
+</body>
+</html>

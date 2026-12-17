@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://juserora.github.io/prototipos-rango/sitemap.xml
